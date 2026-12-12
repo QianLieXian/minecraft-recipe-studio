@@ -8,7 +8,7 @@
 
 - 拖动浮标按浏览器绘制帧移动。快速扫格会保留经过的路径，松开鼠标时一并处理尚未显示的操作。按 Esc 可取消。
 - 离线内嵌 GNU Unifont 13.0.06（@fontsource/unifont 5.3.1，SIL OFL 1.1，版权信息和许可全文在 HTML 内）。阿拉伯文、天城文、泰文等需要复杂排版的文字优先交给系统字体，以保留连写和组合符号。
-- [下载 v1.4.1 离线包](https://github.com/QianLieXian/minecraft-recipe-studio/releases/download/v1.4.1/minecraft-recipe-studio-v1.4.1.zip)，解压后打开 index.html。导出的游戏数据包 ZIP 无需解压。
+- [下载 v1.4.1 离线包](https://github.com/QianLieXian/minecraft-recipe-studio/archive/refs/tags/v1.4.1.zip)，解压后打开 index.html。导出的游戏数据包 ZIP 无需解压。
 
 ## v1.4.0：创造栏、十种语言与统一保存
 
