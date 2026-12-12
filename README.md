@@ -1,6 +1,15 @@
 # Minecraft 自定义合成数据包 Studio
 
+**[打开在线编辑器](https://qianliexian.github.io/minecraft-recipe-studio/) · [GitHub 源码](https://github.com/QianLieXian/minecraft-recipe-studio) · [版本下载](https://github.com/QianLieXian/minecraft-recipe-studio/releases)**
+
 单文件前端：下载 `index.html`，用近期版的 Chrome / Edge 打开即可。无需运行服务器、安装 npm 依赖或登录。内置从原版纹理生成的预览图集，断网也能用；可用自己的客户端 JAR 或模组 JAR 扩充。
+
+## v1.1.0：导入与交互
+
+- 游戏或模组 JAR、数据包 ZIP 和资源包可以拖进网页；也支持直接选择数据包文件夹。在「导入记录与版本」里查看识别数量、来源、错误和可用的导出版本。导入游戏素材不会自动改掉导出目标。
+- 模组 JAR 默认只导入物品、图标和配方索引。「添加模组配方」才会把该模组的配方加到工作台列表。纯数据包若不带纹理，可同时导入对应的模组 JAR 或资源包。
+- 物品支持中文、英文、原版拼音、命名空间 ID 和标签搜索；物品栏默认 96 项，每页可改为 60、144 或 240 项。
+- 桌面可拖拽物品、交换材料槽、Ctrl 拖动复制、拖产出保存、拖动列表排序，或把右侧配方拖回工作台。触屏上仍可点选物品再点槽位。
 
 ## 制作和安装
 
