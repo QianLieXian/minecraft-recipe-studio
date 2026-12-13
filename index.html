@@ -353,6 +353,14 @@ footer{margin-top:18px;padding:12px 14px;background:var(--panel);border:1px soli
  body[data-skin=vanilla] .mast .shell{background:#101a19a6}
  .mast .brand h1{font-size:21px}
 }
+#source{max-width:47%;min-width:0}
+#creativeFilterWrap select{max-width:min(100%,360px)}
+#creativeFilterWrap select:not([hidden]){text-overflow:ellipsis}
+@container(max-width:470px){
+ #source{max-width:none}
+ #creativeFilterWrap select{flex:1 0 60%;min-width:0}
+ #creativeFilterWrap #modTag{flex-basis:100%}
+}
 </style>
 </head>
 <body><header class="mast"><div class="shell"><div class="brand"><svg viewBox="0 0 32 34" class="cube" aria-hidden="true" shape-rendering="crispEdges">
@@ -363,7 +371,7 @@ footer{margin-top:18px;padding:12px 14px;background:var(--panel);border:1px soli
 <path fill="#70ae3d" d="M2 9l14 7v5l-4-2v3l-4-2v-4l-3-1v2l-3-2z"/><path fill="#427532" d="M16 16l14-7v6l-4 2v-2l-4 2v4l-3 2v-3l-3 1z"/>
 <path fill="#9cd858" d="M16 2 30 9l-14 7L2 9z"/><path fill="#6ab442" d="M6 9l4-2 4 2-4 2zm10-3 4-2 4 2-4 2zm-2 7 6-3 4 2-6 3z"/>
 </svg>
-<div><div class="caption">MINECRAFT JAVA · DATA PACKS</div><h1>合成数据包 Studio</h1></div></div><div class="line game-links"><span class="badge" id="verBadge">JAVA 26.4</span><a href="https://github.com/QianLieXian/minecraft-recipe-studio" target="_blank" rel="noopener">GitHub 源码</a><strong>v1.7.0</strong><label class="locale-label" for="locale">界面语言</label><select id="locale" aria-label="界面语言"><option value="auto">🌐 Auto</option><option value="zh">简体中文</option><option value="en">English</option><option value="es">Español</option><option value="hi">हिन्दी</option><option value="ar">العربية</option><option value="fr">Français</option><option value="ru">Русский</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="th">ไทย</option></select></div><button id="openPrefs" aria-label="设置" aria-haspopup="dialog"><svg width="17" height="17" aria-hidden="true" viewBox="0 0 16 16"><path fill="currentColor" fill-rule="evenodd" d="M6 0h4v2h2V1h2v2h1v2h-1v1h2v4h-2v2h1v2h-3v-1h-2v3H6v-3H4v1H1v-2h1v-2H0V6h2V4H1V2h3v1h2zM6 5v1H5v4h1v1h4v-1h1V6h-1V5z"/></svg><span>设置</span></button></div></header>
+<div><div class="caption">MINECRAFT JAVA · DATA PACKS</div><h1>合成数据包 Studio</h1></div></div><div class="line game-links"><span class="badge" id="verBadge">JAVA 26.4</span><a href="https://github.com/QianLieXian/minecraft-recipe-studio" target="_blank" rel="noopener">GitHub 源码</a><strong>v1.8.0</strong><label class="locale-label" for="locale">界面语言</label><select id="locale" aria-label="界面语言"><option value="auto">🌐 Auto</option><option value="zh">简体中文</option><option value="en">English</option><option value="es">Español</option><option value="hi">हिन्दी</option><option value="ar">العربية</option><option value="fr">Français</option><option value="ru">Русский</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="th">ไทย</option></select></div><button id="openPrefs" aria-label="设置" aria-haspopup="dialog"><svg width="17" height="17" aria-hidden="true" viewBox="0 0 16 16"><path fill="currentColor" fill-rule="evenodd" d="M6 0h4v2h2V1h2v2h1v2h-1v1h2v4h-2v2h1v2h-3v-1h-2v3H6v-3H4v1H1v-2h1v-2H0V6h2V4H1V2h3v1h2zM6 5v1H5v4h1v1h4v-1h1V6h-1V5z"/></svg><span>设置</span></button></div></header>
 <dialog id="preferences" aria-labelledby="settingsTitle">
  <div class="prefHead"><h2 id="settingsTitle">设置</h2><button id="closePrefs" aria-label="关闭">×</button></div>
  <div class="prefNav"><button data-section="displayPrefs" aria-pressed="true">显示</button><button data-section="safetyPrefs" aria-pressed="false">操作确认</button><button data-section="helpPrefs" aria-pressed="false">使用说明</button></div>
@@ -409,7 +417,7 @@ footer{margin-top:18px;padding:12px 14px;background:var(--panel);border:1px soli
 <div class="inv">
 <div class="line between"><strong>物品栏</strong><span id="selection" class="muted" aria-live="polite"></span></div>
 <div class="line sub" style="margin-top:8px"><input class="grow" id="search" type="search" aria-keyshortcuts="/" title="/" placeholder="中文 / 英文 / 拼音 / ID / #标签" aria-label="搜索物品" autocomplete="off"><select id="source" aria-label="物品来源"><option value="">全部来源</option></select><button id="manual" title="添加未被自动扫描识别的物品或标签">＋ ID</button></div>
-<div class="line creative-filter" id="creativeFilterWrap"><label class="muted" for="creativeFilter">原版创造栏</label><select id="creativeFilter" aria-label="原版创造栏"></select></div><div class="invgrid" id="invgrid"></div>
+<div class="line creative-filter" id="creativeFilterWrap"><label class="muted" for="creativeFilter">物品分组</label><select id="creativeFilter" aria-label="物品分组"></select><select id="modTag" aria-label="按物品标签筛选" hidden></select></div><div class="invgrid" id="invgrid"></div>
 <div class="line pager page-controls"><button id="prev" aria-label="上一页">‹</button><span id="pageCount" class="muted"></span><button id="next" aria-label="下一页">›</button><label class="muted nowrap">每页 <select id="perPage" aria-label="每页物品数"><option>60</option><option selected>96</option><option>144</option><option>240</option></select></label><label class="muted nowrap" style="margin-left:auto">格子缩放 <input id="zoom" type="range" min="34" max="78" value="56"></label></div>
 </div></div>
 <p class="muted slim" id="hints">先点格子再点物品，或反过来。Ctrl 拖过空材料格可连填；Ctrl+Shift 可覆盖。方向键走格，Shift+方向键连填，Delete 清槽。</p>
@@ -820,6 +828,12 @@ Object.assign(DICT,{
   "데이터 팩 설정",
   "การตั้งค่าดาต้าแพ็ก"
  ]
+});
+Object.assign(DICT,{
+ '物品分组':['Item groups','Grupos de objetos','वस्तु समूह','مجموعات العناصر','Groupes d’objets','Группы предметов','アイテム分類','아이템 그룹','กลุ่มไอเทม'],
+ '全部分组':['All groups','Todos los grupos','सभी समूह','كل المجموعات','Tous les groupes','Все группы','すべての分類','모든 그룹','ทุกกลุ่ม'],
+ '全部物品':['All items','Todos los objetos','सभी वस्तुएँ','كل العناصر','Tous les objets','Все предметы','すべてのアイテム','모든 아이템','ไอเทมทั้งหมด'],
+ '按物品标签筛选':['Filter by item tag','Filtrar por etiqueta','टैग से छाँटें','تصفية حسب الوسم','Filtrer par tag','Фильтр по тегу','タグで絞り込む','태그로 필터링','กรองตามแท็ก']
 });
 const languages=['en','es','hi','ar','fr','ru','ja','ko','th'];
 const languageTags={zh:'zh-Hans',en:'en',es:'es',hi:'hi',ar:'ar',fr:'fr',ru:'ru',ja:'ja',ko:'ko',th:'th'};
@@ -1292,7 +1306,7 @@ const nameGroup=k=>creativeTabs[creativeTabIndex.get(k)]?.labels?.[uiLang]||crea
 const firstGroup=new Map(), vanillaOrder=new Map();
 let vorder=0;
 for(const tab of creativeTabs)for(const short of tab.items){const k='minecraft:'+short;if(!firstGroup.has(k))firstGroup.set(k,tab.id);if(!vanillaOrder.has(k))vanillaOrder.set(k,vorder++);}
-const modLabels=new Map();
+const modLabels=new Map(),groupTranslations=new Map();
 const normalizeSearch=x=>String(x||'').normalize('NFKC').toLowerCase().trim();
 function fold(x){return normalizeSearch(x).normalize('NFD').replace(/([a-z])\p{M}+/gu,'$1').normalize('NFC')}
 const flatSearch=x=>fold(x).replace(/[:#_\-\s./]+/g,'');
@@ -1311,17 +1325,94 @@ function refreshItemIndex(){
  browseKeys=[...indexed.values()].sort((a,b)=>Number(a.tag)-Number(b.tag)||Number(b.ns==='minecraft')-Number(a.ns==='minecraft')||((Number.isFinite(a.rank)||Number.isFinite(b.rank))?(a.rank-b.rank):0)||collateIds(a.k,b.k));
  indexRevision=key;
 }
-function scopeAllows(e,scope,wantTag,q){
- if(scope.startsWith('src:')&&!importSources.get(scope.slice(4))?.keySet?.has(e.k))return false;
- if(scope==='#'&&!e.tag||scope==='vanilla'&&e.ns!=='minecraft'||scope==='mod'&&e.ns==='minecraft'||scope.startsWith('ns:')&&scope.slice(3)!==e.ns)return false;
- if((wantTag&&!e.tag)||(!wantTag&&!q&&!scope.startsWith('src:')&&e.tag))return false;
- return true;
+const nsOf=k=>k.replace(/^#/,'').split(':')[0];
+const modTitle=ns=>{
+ const names=groupTranslations.get(ns);
+ return names?.[uiLang]||names?.en||modLabels.get(ns)||ns;
+};
+function namespaceTitle(ns){
+ const title=modTitle(ns);
+ return title===ns?ns:title+' · '+ns;
 }
-function inventoryResults(q,scope='',group=''){
+let menuRevision='', modCounts=new Map(), tagMembers=new Map();
+function updateCatalogMenus(){
+ if(menuRevision===indexRevision)return;
+ menuRevision=indexRevision;
+ modCounts=new Map();
+ for(const x of browseKeys)if(!x.tag&&x.ns!=='minecraft')modCounts.set(x.ns,(modCounts.get(x.ns)||0)+1);
+ const sources=[...importSources.values()].filter(s=>s.keys.length);
+ menuOptions($('source'),[['',L('全部来源')],['vanilla',L('原版物品')],['mod',L('模组物品')],['#',L('# 物品标签')],
+   ...[...modCounts.keys()].map(ns=>['ns:'+ns,namespaceTitle(ns)]),
+   ...sources.map(s=>['src:'+s.name,L('导入：')+s.name])]);
+}
+let filterRevision='';
+function updateGroups(source){
+ const rev=JSON.stringify([indexRevision,source]);
+ const rec=source.startsWith('src:')?importSources.get(source.slice(4)):null;
+ const multi=!source||source==='mod'||!!rec;
+ const allowVanilla=!source||source==='vanilla'||rec?.hasVanilla;
+ const allowMod=multi||source.startsWith('ns:');
+ if(filterRevision!==rev){
+   const choices=[['',L('全部分组')]];
+   if(allowVanilla)choices.push(...creativeTabs.map(t=>[t.id,nameGroup(t.id)]),['other',L('其他原版物品')]);
+   if(allowMod){
+     const pools=rec?rec.namespaces:modCounts;
+     for(const [ns,size] of pools){
+       if(source.startsWith('ns:')&&source!=='ns:'+ns)continue;
+       choices.push(['mod:'+ns,namespaceTitle(ns)+' ('+size+')']);
+     }
+   }
+   menuOptions($('creativeFilter'),choices);
+   if(choices.length===2&&(rec?.kind==='模组'||source.startsWith('ns:')))$('creativeFilter').value=choices[1][0];
+   $('creativeFilterWrap').hidden=choices.length<=1;
+   filterRevision=rev;
+ }
+ const group=$('creativeFilter').value;
+ const ns=group.startsWith('mod:')?group.slice(4):source.startsWith('ns:')?source.slice(3):'';
+ updateTagMenu(rec,ns,group,rev);
+ return group;
+}
+let tagRevision='';
+function updateTagMenu(rec,ns,group,rev){
+ const token=JSON.stringify([rev,group]);
+ if(token===tagRevision)return;
+ tagRevision=token;
+ const field=$('modTag');
+ tagMembers=new Map();
+ const labels=new Map();
+ if(ns||rec?.kind==='模组'){
+   for(const source of rec?[rec]:importSources.values()){
+     for(const [key,ids,names] of source.tagGroups||[]){
+       if(ns&&nsOf(key)!==ns)continue;
+       const set=tagMembers.get(key)||new Set();
+       for(const k of ids)if(!ns||nsOf(k)===ns)set.add(k);
+       if(!set.size)continue;
+       tagMembers.set(key,set);
+       labels.set(key,names?.[uiLang]||names?.en||key);
+     }
+   }
+ }
+ menuOptions(field,[['',L('全部物品')],...[...tagMembers].sort(([a],[b])=>collateIds(a,b)).map(([k,v])=>[k,labels.get(k)+' ('+v.size+')'])]);
+ field.hidden=tagMembers.size===0;
+ field.title=field.value||L('按物品标签筛选');
+}
+function scopeAllows(e,scope,wantTag,q){
+ if(scope.startsWith('src:')){
+   const src=importSources.get(scope.slice(4));
+   if(!src?.keySet.has(e.k)&&!(wantTag&&src?.ownTags.has(e.k)))return false;
+ }
+ if(scope==='#'&&!e.tag||scope==='vanilla'&&e.ns!=='minecraft'||scope==='mod'&&e.ns==='minecraft'||scope.startsWith('ns:')&&scope.slice(3)!==e.ns)return false;
+ if(wantTag)return e.tag;
+ if(scope.startsWith('src:'))return !e.tag||importSources.get(scope.slice(4))?.kind!=='模组';
+ return !e.tag||!!q&&!scope.startsWith('ns:')&&scope!=='mod';
+}
+function inventoryResults(q,scope='',group='',tag=''){
  refreshItemIndex();
  const query=fold(q), wantTag=query.startsWith('#')||scope==='#', terms=query.replace(/^#/,'').split(/[\s,，]+/).filter(Boolean).map(s=>[s,flatSearch(s)]), qs=flatSearch(query);
  const groupTab=creativeTabs[creativeTabIndex.get(group)];
  let data=browseKeys;
+ if(group.startsWith('mod:'))data=data.filter(e=>e.ns===group.slice(4)&&(wantTag||!e.tag));
+ if(tag)data=data.filter(e=>tagMembers.get(tag)?.has(e.k));
  if(groupTab&&!wantTag)data=groupTab.items.map(k=>indexed.get('minecraft:'+k)).filter(Boolean);
  else if(group==='other'&&!wantTag)data=browseKeys.filter(x=>!x.tag&&x.ns==='minecraft'&&!x.group);
  if(!query)return data.filter(x=>scopeAllows(x,scope,wantTag,query)).map(x=>x.k);
@@ -1341,14 +1432,15 @@ function menuOptions(el,opts){
 }
 function renderInventory(){
  refreshItemIndex();
- const groups=[...new Set(browseKeys.filter(x=>!x.tag&&x.ns!=='minecraft').map(x=>x.ns))];
- menuOptions($('source'),[['',L('全部来源')],['vanilla',L('原版物品')],['mod',L('模组物品')],['#',L('# 物品标签')],...groups.map(x=>['ns:'+x,modLabels.has(x)?modLabels.get(x)+' · '+x:x]),...[...importSources.values()].filter(x=>x.keys?.length).map(x=>['src:'+x.name,L('导入：')+x.name])]);
- const source=$('source').value, allowGroup=source===''||source==='vanilla';
- $('creativeFilterWrap').hidden=!allowGroup;
- menuOptions($('creativeFilter'),[['',L('全部创造栏')],...creativeTabs.map(t=>[t.id,nameGroup(t.id)]),['other',L('其他原版物品')]]);
- const group=allowGroup?$('creativeFilter').value:'';
- const q=$('search').value, searchKey=JSON.stringify([q,source,catalogRevision,uiLang,group]);
- if(!reusedSearch||searchKey!==searchedKey){reusedSearch=inventoryResults(q,source,group);searchedKey=searchKey}
+ updateCatalogMenus();
+ const source=$('source').value,group=updateGroups(source);
+ $('source').title=$('source').selectedOptions[0]?.text||'';
+ $('creativeFilter').title=$('creativeFilter').selectedOptions[0]?.text||'';
+ const q=$('search').value;
+ $('modTag').disabled=q.trimStart().startsWith('#');
+ const tag=$('modTag').disabled?'':$('modTag').value;
+ const searchKey=JSON.stringify([q,source,catalogRevision,uiLang,group,tag]);
+ if(!reusedSearch||searchKey!==searchedKey){reusedSearch=inventoryResults(q,source,group,tag);searchedKey=searchKey}
  const keys=reusedSearch, per=[60,96,144,240].includes(cfg.perPage)?cfg.perPage:96;
  const max=Math.max(1,Math.ceil(keys.length/per));page=Math.min(max-1,Math.max(0,page));
  const inv=$('invgrid'), viewKey=searchKey+'@'+page+':'+per;
@@ -1358,7 +1450,7 @@ function renderInventory(){
      const it=indexed.get(k), groupID=it.tag?'#':it.ns!=='minecraft'?it.ns:group||it.group||'other';
      if(!q.trim()&&groupID!==priorGroup){
        const title=document.createElement('div');title.className='inv-group';title.dataset.group=groupID;
-       title.textContent=it.tag?L('# 物品标签'):it.ns!=='minecraft'?(modLabels.get(it.ns)||it.ns):groupID==='other'?L('其他原版物品'):nameGroup(groupID);
+       title.textContent=it.tag?L('# 物品标签'):it.ns!=='minecraft'?modTitle(it.ns):groupID==='other'?L('其他原版物品'):nameGroup(groupID);
        parts.append(title);priorGroup=groupID;
      }
      const item=document.createElement('button');item.type='button';item.className='slot'+(selected===k?' chosen':'');item.dataset.item=k;item.dataset.uiDrag='item';
@@ -1369,7 +1461,7 @@ function renderInventory(){
      const reset=document.createElement('button');reset.type='button';reset.textContent=L('重置筛选');
      reset.onclick=()=>{
        clearTimeout(searchLater);page=0;
-       $('search').value=$('source').value=$('creativeFilter').value='';
+       $('search').value=$('source').value=$('creativeFilter').value=$('modTag').value='';
        renderInventory();$('search').focus();
      };
      msg.append(' ',reset);parts.append(msg)}
@@ -1664,6 +1756,23 @@ async function scanAssets(entries, file, keep=true, allowFormat=true){
  }
  const byPath=new Map(), localTextures=tagKeys.map(k=>[k,null,null]);
  const localeCodes={zh:['zh_cn','zh_tw'],en:['en_us'],es:['es_es','es_mx'],hi:['hi_in'],ar:['ar_sa'],fr:['fr_fr','fr_ca'],ru:['ru_ru'],ja:['ja_jp'],ko:['ko_kr'],th:['th_th']};
+ const groupNames=new Map(),tagNames=new Map();
+ for(const [ns,dicts] of langs){
+   for(const [locale,codes] of Object.entries(localeCodes))for(const code of codes){
+     const dict=dicts[code];if(!dict)continue;
+     const title=dict['itemGroup.'+ns]||dict['itemGroup.'+ns+'.main'];
+     if(typeof title==='string'&&title.length<=100){
+       if(!groupNames.has(ns))groupNames.set(ns,{});
+       groupNames.get(ns)[locale]??=title;
+     }
+     for(const [key,label] of Object.entries(dict)){
+       if(!key.startsWith('tag.item.'+ns+'.')||typeof label!=='string'||label.length>120)continue;
+       const tag='#'+ns+':'+key.slice(10+ns.length).replaceAll('.','/');
+       if(!tagNames.has(tag))tagNames.set(tag,{});
+       tagNames.get(tag)[locale]??=label;
+     }
+   }
+ }
  for(const k of keys){
   let [ns,path]=k.split(':');
   const l=langs.get(ns), local=path.replaceAll('/','.'), names={...(catalog.get(k)?.names||{})};
@@ -1696,7 +1805,7 @@ async function scanAssets(entries, file, keep=true, allowFormat=true){
      ks.forEach(k=>addItem(k,{url}));icons.push([ks,blob]);
    }catch{}
  }
- return {items:keys.size,icons:icons.length,format:knownFormat, game:jarVersion?.id||jarVersion?.name||'', localTextures,iconBytes:icons};
+ return {items:keys.size,icons:icons.length,format:knownFormat, game:jarVersion?.id||jarVersion?.name||'', localTextures,iconBytes:icons,groupNames:[...groupNames],tagNames};
 }
 function applyZoom(){
  const v=Number(cfg.zoom)||56;
@@ -1712,7 +1821,7 @@ function showSources(){
   sub.textContent=[s.game?'Java '+s.game:L(s.kind),s.format?L("包格式 ")+s.format:'',s.keys?.length?s.keys.length+L(" 个 ID / 标签"):'',s.icons!=null?s.icons+L(" 张纹理"):'',s.recipes?s.recipes+L(" 条配方"):'',s.cached===false?L("本次会话有效"):''].filter(Boolean).join(' · ');
   row.append(title,sub);
   if(s.keys?.length){
-    const a=document.createElement('button');a.textContent=L("看物品");a.onclick=()=>{renderInventory();$('source').value='src:'+s.name;page=0;$('search').value='';renderInventory();$('invgrid').scrollIntoView({block:'nearest'})};row.append(a);
+    const a=document.createElement('button');a.textContent=L("看物品");a.onclick=()=>{renderInventory();$('source').value='src:'+s.name;$('creativeFilter').value=$('modTag').value='';page=0;$('search').value='';renderInventory();$('invgrid').scrollIntoView({block:'nearest'})};row.append(a);
   }
   if(s.game&&s.format){
    const a=document.createElement('button');a.textContent=L("设为导出版本");a.onclick=()=>{
@@ -1731,20 +1840,84 @@ function showSources(){
  }));
  if(!list.children.length){const li=document.createElement('li');li.textContent=L("还没有导入记录。");list.append(li)}
 }
+// In sources11, scanner rows have five fields. Three-field rows were added for
+// tag/recipe references and must not be treated as items provided by the JAR.
+function sourceRows(items,record){
+ if(record.kind!=='模组')return items;
+ const ns=new Set((record.modNames||[]).map(([k])=>k));
+ const defs=items.filter(row=>row.length>=5&&!row[0].startsWith('#')&&nsOf(row[0])!=='minecraft');
+ // Data-only mods sometimes register items at runtime. Without static assets,
+ // only fall back to IDs from a namespace explicitly declared by the mod.
+ if(!defs.length)for(const row of items){
+   const key=row[0];
+   if(!key.startsWith('#')&&nsOf(key)!=='minecraft'&&ns.has(nsOf(key)))defs.push(row);
+ }
+ for(const [k] of defs)ns.add(nsOf(k));
+ const tags=items.filter(([k])=>k.startsWith('#')&&ns.has(nsOf(k)));
+ return [...defs,...tags];
+}
+function indexSource(record,rows){
+ const keys=[], namespaces=new Map(), ownTags=new Set();
+ let hasVanilla=false;
+ for(const [key] of rows){
+   if(key.startsWith('#')&&record.kind==='模组'){ownTags.add(key);continue}
+   keys.push(key);
+   if(key.startsWith('#'))continue;
+   const ns=nsOf(key);
+   if(ns==='minecraft')hasVanilla=true;
+   else namespaces.set(ns,(namespaces.get(ns)||0)+1);
+ }
+ for(const [namespace,title] of record.modNames||[])modLabels.set(namespace,title);
+ for(const [ns,names] of record.groupNames||[])groupTranslations.set(ns,names);
+ const entry={...record,keys,keySet:new Set(keys),ownTags,hasVanilla,namespaces:new Map([...namespaces].sort(([a],[b])=>collateIds(a,b)))};
+ importSources.set(entry.name,entry);catalogRevision++;
+ return entry;
+}
 function readSource(data,name){
- for(const [k,label,en,texturePath,names] of data.items||[])addItem(k,{...(label?{name:label}:{}),...(en?{en}:{}),...(texturePath?{texturePath}:{}),...(names?{names}:{})});
+ const record={...data.record,name},rows=sourceRows(data.items||[],record);
+ for(const [k,label,en,texturePath,names] of rows)addItem(k,{...(label?{name:label}:{}),...(en?{en}:{}),...(texturePath?{texturePath}:{}),...(names?{names}:{})});
  for(const [ks,blob] of data.iconBytes||data.iconsOld||[]){const url=URL.createObjectURL(blob);ks.forEach(k=>addItem(k,{url}))}
- for(const [namespace,title] of data.record?.modNames||[])modLabels.set(namespace,title);
- const rec={...data.record,name,keys:(data.items||[]).map(x=>x[0])};rec.keySet=new Set(rec.keys);importSources.set(name,rec);catalogRevision++;
+ indexSource(record,rows);
 }
 async function rememberSource(name,result,kind,recipeCandidates,discovered){
  const items=new Map(result?.localTextures?.map(x=>[x[0],x])||[]);
- for(const key of discovered)if(!items.has(key)){const c=catalog.get(key);items.set(key,[key,c?.name,c?.en]);}
- const record={name,kind,icons:result?.icons??0,game:result?.game??'',format:result?.format??null,keys:[...items.keys()],recipeCandidates:kind==='模组'?[...recipeCandidates]:[],recipes:recipeCandidates.size,cached:true,modNames:result?.modNames||[]};
- record.keySet=new Set(record.keys);importSources.set(name,record);catalogRevision++;
- const data={items:[...items.values()],iconBytes:result?.iconBytes||[],record:{...record,keys:undefined,keySet:undefined}};
- try{const prev=await dbRead('sources11')||new Map();prev.set(name,data);await dbWrite('sources11',prev)}catch{record.cached=false;storageNote=L("部分本机素材没有写入浏览器缓存，重新打开时需再次导入。")}
- return record;
+ const owners=new Set((result?.modNames||[]).map(([ns])=>ns));
+ const infer=kind==='模组'&&![...items.keys()].some(k=>!k.startsWith('#')&&nsOf(k)!=='minecraft');
+ for(const key of discovered)if(!items.has(key)){
+   if(kind==='模组'&&(!infer||nsOf(key)==='minecraft'||!owners.has(nsOf(key))))continue;
+   if(!catalog.has(key))addItem(key);
+   const c=catalog.get(key);items.set(key,[key,c?.name,c?.en]);
+ }
+ const record={name,kind,icons:result?.icons??0,game:result?.game??'',format:result?.format??null,recipeCandidates:kind==='模组'?[...recipeCandidates]:[],recipes:recipeCandidates.size,cached:true,modNames:result?.modNames||[],groupNames:result?.groupNames||[],tagGroups:result?.tagGroups||[]};
+ const rows=sourceRows([...items.values()],record);
+ const entry=indexSource(record,rows);
+ const data={items:rows,iconBytes:result?.iconBytes||[],record};
+ try{const prev=await dbRead('sources11')||new Map();prev.set(name,data);await dbWrite('sources11',prev)}catch{entry.cached=false;storageNote=L("部分本机素材没有写入浏览器缓存，重新打开时需再次导入。")}
+ return entry;
+}
+// Follow tag-to-tag references locally. Only members with item evidence in
+// this file are eligible. Limit traversal even for cyclic or very large packs.
+function resolveModTags(rawTags,assets){
+ const owned=new Set(assets.localTextures.map(([k])=>k).filter(k=>!k.startsWith('#')&&nsOf(k)!=='minecraft'));
+ const namespaces=new Set([...owned].map(nsOf)),groups=[];
+ let budget=250000;
+ for(const key of rawTags.keys()){
+   if(!namespaces.has(nsOf(key)))continue;
+   const seen=new Set(),members=new Set(),queue=[key];
+   while(queue.length&&budget>0){
+     const tag=queue.pop();
+     if(seen.has(tag))continue;
+     seen.add(tag);
+     for(const ref of rawTags.get(tag)||[]){
+       if(--budget<0)break;
+       if(ref.startsWith('#'))queue.push(ref);
+       else if(owned.has(ref))members.add(ref);
+     }
+   }
+   if(members.size)groups.push([key,[...members],assets.tagNames.get(key)||{}]);
+   if(budget<=0)break;
+ }
+ return groups;
 }
 async function expandNested(entries){
  let total=0, mount=0;
@@ -1773,7 +1946,7 @@ function findPackRoot(entries){
 function inspectIDs(r,found){
  const add=v=>{
   if(typeof v==='string'){
-   try{const raw=v.trim(), k=(raw.startsWith('#')?'#':'')+id(raw.replace(/^#/,''));if(!catalog.has(k))addItem(k);found.add(k)}catch{}
+   try{const raw=v.trim(), k=(raw.startsWith('#')?'#':'')+id(raw.replace(/^#/,''));found.add(k)}catch{}
   }else if(Array.isArray(v))v.forEach(add);
   else if(isObj(v)){
     for(const k of ['item','id','tag','items','ingredient','ingredients','input','outputs','output','result','base','addition','template'])if(own(v,k)){
@@ -1788,12 +1961,12 @@ async function importArchive(name,rawEntries,mode,incoming,extras){
  const isJar=mode==='jar', entries=findPackRoot(rawEntries);
  if(isJar)try{await expandNested(entries)}catch(e){console.warn(L("部分内嵌库未读取"),e.message)}
  const all=[...entries.keys()], meta=isJar?null:await jsonAt(entries,'pack.mcmeta');
- const finds=new Set(), ideas=new Map(), errors=[];
- const assets=all.some(n=>n.startsWith('assets/')||n==='reports/registries.json'||n==='version.json')?await scanAssets(entries,{name},false,false):null;
+ const finds=new Set(),ideas=new Map(),errors=[],rawTags=new Map();
+ const assets=isJar||all.some(n=>n.startsWith('assets/')||n==='reports/registries.json'||n==='version.json')?await scanAssets(entries,{name},false,false):null;
  if(isJar&&assets&&!assets.game){
    const defs=[];
    const fabric=await jsonAt(entries,'fabric.mod.json'), quilt=await jsonAt(entries,'quilt.mod.json');
-   if(typeof fabric?.id==='string'&&typeof fabric.name==='string')defs.push([fabric.id,fabric.name.slice(0,100)]);
+   if(typeof fabric?.id==='string')defs.push([fabric.id,typeof fabric.name==='string'?fabric.name.slice(0,100):fabric.id]);
    const q=quilt?.quilt_loader;
    if(typeof q?.id==='string'&&typeof q.metadata?.name==='string')defs.push([q.id,q.metadata.name.slice(0,100)]);
    for(const file of ['META-INF/neoforge.mods.toml','META-INF/mods.toml']){
@@ -1807,6 +1980,7 @@ async function importArchive(name,rawEntries,mode,incoming,extras){
    assets.modNames=[...new Map(defs)];for(const [namespace,title] of assets.modNames)modLabels.set(namespace,title);
  }
  const kind=isJar?(assets?.game?'原版客户端':'模组'):(mode==='folder'?'数据包文件夹':(all.some(isRecipePath)||meta?'数据包 ZIP':'资源包'));
+ const hasItemAssets=assets?.localTextures.some(([k])=>!k.startsWith('#')&&nsOf(k)!=='minecraft');
  const readingPaths=all.filter(isRecipePath), max=isJar?6000:12000;
  if(!isJar&&meta?.pack?.pack_format&&Number(meta.pack.pack_format)<82)errors.push(L("旧包版本未覆盖当前导出目标；旧版或模组专用配方仍需确认目标版本的格式。"));
  for(let i=0;i<Math.min(max,readingPaths.length);i+=75){
@@ -1814,7 +1988,9 @@ async function importArchive(name,rawEntries,mode,incoming,extras){
   for(const [p,r] of out){
    if(!r){errors.push(p+L(" 无法解析"));continue}
    try{
-    const k=idFromPath(p);inspectIDs(r,finds);if(!isJar||kind==='模组')addRecord(ideas,k,r);
+    const k=idFromPath(p);
+    if(kind!=='模组'||!hasItemAssets)inspectIDs(r,finds);
+    if(!isJar||kind==='模组')addRecord(ideas,k,r);
    }catch(e){errors.push(p+'：'+e.message)}
   }
  }
@@ -1823,7 +1999,15 @@ async function importArchive(name,rawEntries,mode,incoming,extras){
   const tag=p.match(/^data\/([a-z0-9_.-]+)\/tags\/items?\/([a-z0-9_./-]+)\.json$/);
   if(tag){
     const tk='#'+tag[1]+':'+tag[2];finds.add(tk);if(!catalog.has(tk))addItem(tk);
-    const v=await jsonAt(entries,p);if(Array.isArray(v?.values))inspectIDs({ingredients:v.values},finds);
+    const v=await jsonAt(entries,p);
+    if(Array.isArray(v?.values)){
+      const members=kind==='模组'?new Set():finds;
+      inspectIDs({ingredients:v.values},members);
+      if(kind==='模组'){
+        rawTags.set(tk,members);
+        if(!hasItemAssets)for(const k of members)finds.add(k);
+      }
+    }
   }
   if(isJar||isRecipePath(p)||!(/^(?:data\/|pack\.png$)/.test(p)||meta?.overlays?.entries?.some?.(o=>typeof o?.directory==='string'&&p.startsWith(o.directory+'/'))))continue;
   if(/^data\/.+\/advancement\/studio_unlock\//.test(p)){
@@ -1832,8 +2016,9 @@ async function importArchive(name,rawEntries,mode,incoming,extras){
   }
   try{extras.set(p,await entry.bytes())}catch(e){errors.push(p+'：'+(e.message||e))}
  }
- if(!assets&&!meta&&!ideas.size&&!finds.size)fail(L("找不到物品、配方或数据包目录。检查是否选了客户端 JAR 或正确的数据包。"));
+ if((!assets||isJar&&!assets.game&&!assets.modNames?.length&&!assets.localTextures.length)&&!meta&&!ideas.size&&!finds.size)fail(L("找不到物品、配方或数据包目录。检查是否选了客户端 JAR 或正确的数据包。"));
  if(!isJar)for(const [k,v] of ideas)if(!incoming.has(k))incoming.set(k,v);
+ if(kind==='模组'&&assets)assets.tagGroups=resolveModTags(rawTags,assets);
  const record=await rememberSource(name,assets,kind,ideas,finds);
  return {record,errors,meta};
 }
@@ -2229,7 +2414,9 @@ on('newRecipe','click',()=>{
 on('save','click',saveRecipe);on('invgrid','click',inventoryClick);
 on('savedSearch','input',()=>{recipeWindow=80;renderRows()});on('moreRecipes','click',()=>{recipeWindow+=80;renderRows()});on('checkPack','click',packCheck);
 window.addEventListener('pagehide',storeWorkbench);
-let searchLater;on('search','input',()=>{page=0;clearTimeout(searchLater);searchLater=setTimeout(renderInventory,65)});on('source','change',()=>{page=0;renderInventory()});on('creativeFilter','change',()=>{page=0;renderInventory()});
+let searchLater;on('search','input',()=>{page=0;clearTimeout(searchLater);searchLater=setTimeout(renderInventory,65)});on('source','change',()=>{$('creativeFilter').value='';$('modTag').value='';page=0;renderInventory()});
+on('creativeFilter','change',()=>{$('modTag').value='';page=0;renderInventory()});
+on('modTag','change',()=>{$('modTag').title=$('modTag').value||L('按物品标签筛选');page=0;renderInventory()});
 on('prev','click',()=>{page--;renderInventory()});on('next','click',()=>{page++;renderInventory()});
 on('zoom','input',()=>{cfg.zoom=Number($('zoom').value);applyZoom()});on('zoom','change',persist);
 on('perPage','change',()=>{cfg.perPage=Number($('perPage').value);page=0;renderInventory();persist()});
@@ -2289,7 +2476,18 @@ for(const [selector,item] of [['section.card .bar h2','crafting_table'],['aside.
  const badge=document.createElement('span');badge.className='headingIcon';badge.setAttribute('aria-hidden','true');
  badge.append(icon('minecraft:'+item));label.prepend(badge);
 }
-for(const r of recipes.values())collectIDs(r.recipe);
+function restoreRecipeItems(){
+ // Do not register other mods merely because a cached compatibility recipe
+ // references them. Standalone recipes and user edits can still supply IDs.
+ const bundled=new Set();
+ if(recipes.size)for(const src of importSources.values()){
+   for(const [key,entry] of src.recipeCandidates||[]){
+     const saved=recipes.get(key);
+     if(saved&&JSON.stringify(saved.recipe)===JSON.stringify(entry.recipe))bundled.add(key);
+   }
+ }
+ for(const [key,entry] of recipes)if(!bundled.has(key))collectIDs(entry.recipe);
+}
 syncSettings();renderAll();
  if(rawDirty&&recovered){$('preview').value=restoredRaw;$('rawPanel').open=true;updateReadiness();}
  if(recovered)note(L('已恢复上次未保存的工作台草稿。'));
@@ -2299,6 +2497,6 @@ restoreFiles=Promise.allSettled([dbRead('extraFiles').then(v=>{if(v)for(const [k
    for(const [k,n] of rs.items||[])addItem(k,n?{name:n}:{});
    for(const [ks,blob] of rs.icons||[]){const url=URL.createObjectURL(blob);ks.forEach(k=>addItem(k,{url}))}
  }
-}),dbRead('sources11').then(v=>{for(const [name,data] of v||[])readSource(data,name);})]).catch(()=>{}).finally(()=>{tLoaded=true;catalogRevision++;renderInventory();renderRows();renderBoard();showSources()});
+}),dbRead('sources11').then(v=>{for(const [name,data] of v||[])readSource(data,name);})]).catch(()=>{}).finally(()=>{tLoaded=true;restoreRecipeItems();catalogRevision++;renderInventory();renderRows();renderBoard();showSources()});
 
 </script></body></html>
