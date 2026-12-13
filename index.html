@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>合成数据包 Studio · Minecraft Java</title>
 <style>
-*{box-sizing:border-box}html{color-scheme:light}body{--page:#ededeb;--panel:#fff;--edge:#d1d1ca;--ink:#222b22;--quiet:#586255;--green:#326c37;--soft:#e8f1e4;--slot:56px;margin:0;background:var(--page);color:var(--ink);font:15px Unifont,system-ui,sans-serif}body.gray{--page:#d6d7d5;--panel:#e9e9e8;--edge:#b9bdba}.shell{max-width:1290px;margin:auto;padding:0 24px 24px}.mast{background:#202c22;color:#fff;border-bottom:5px solid #4d8145}.mast .shell{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:18px;padding-bottom:18px}.brand{display:flex;align-items:center;gap:13px}.logo{width:38px;height:38px;background:#71944b;box-shadow:inset 0 -12px #805c3b,inset 0 4px #a3bb72,inset 4px 0 #57773d,inset -4px 0 #3e542f;border:2px solid #171d17;image-rendering:pixelated}.mast h1{margin:2px 0;font-size:clamp(19px,3vw,27px);letter-spacing:.02em}.caption{font-size:11px;color:#c1d2bd;letter-spacing:.12em;font-weight:700}.badge{background:#314432;border:1px solid #62815d;color:#e1eddb;padding:7px 10px;white-space:nowrap;font:700 12px Unifont,monospace}.layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(300px,1fr);gap:18px;margin-top:20px;align-items:start}.card{background:var(--panel);border:1px solid var(--edge);border-radius:6px;overflow:hidden;box-shadow:0 2px 0 #0001}.bar{padding:14px 16px;background:var(--soft);border-bottom:1px solid var(--edge);display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.bar h2{font-size:16px;margin:0}.body{padding:16px}.line{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.between{justify-content:space-between}.line>*{min-width:0}.grow{flex:1}.muted,small{color:var(--quiet);font-size:12px;line-height:1.55}.label{display:block;font-weight:700;font-size:12px;margin-bottom:5px;color:var(--quiet)}button,input,select,textarea{font:inherit;color:inherit}button,select{cursor:pointer}button,.button{border:1px solid #888d85;background:#dedfda;box-shadow:inset 0 2px #fff9,inset 0 -2px #a3a7a1;padding:7px 10px;border-radius:3px;font-size:13px;font-weight:700}button:hover,.button:hover{background:#edf0ea;border-color:#3b713c}button.green{color:#fff;background:#407842;border-color:#28522b;box-shadow:inset 0 2px #ffffff40,inset 0 -2px #203d24}button.green:hover{background:#4c8a4e}button[disabled]{opacity:.5;cursor:default}button.active{outline:2px solid #3c7745;outline-offset:-2px;background:#e6f3df}input:not([type=checkbox]):not([type=range]),select,textarea{padding:7px 8px;background:var(--panel);border:1px solid #aaafa7;border-radius:3px;min-height:34px}input[type=number]{max-width:85px}input[type=range]{width:96px;accent-color:#38723e}textarea{width:100%;height:145px;resize:vertical;font:12px Unifont,monospace;tab-size:2}.bench{background:#c6c6c6;border:2px solid #252525;box-shadow:inset 3px 3px #fff,inset -3px -3px #575757;margin:14px 0;padding:14px 17px 18px;color:#242424}.bench h3{margin:0 0 13px;font-size:14px}.zone{display:flex;align-items:center;justify-content:center;gap:clamp(8px,3vw,29px);min-height:calc(var(--slot) + 20px);padding:6px 0 13px}.cells{display:grid;grid-template-columns:repeat(var(--cols),var(--slot));gap:0}.slot{width:var(--slot);height:var(--slot);padding:0;border:0;border-radius:0;background:#8b8b8b;color:white;box-shadow:inset 2px 2px #373737,inset -2px -2px #fff;position:relative;display:grid;place-items:center;min-width:0}.slot:hover,.slot.target{background:#a5bba0}.slot.target{outline:2px solid #385c33;outline-offset:-3px}.slot.result{--slot:66px}.slot .num,.miniout .num{position:absolute;right:4px;bottom:2px;font:700 13px Unifont,monospace;text-shadow:1px 2px #242424;color:white}.arrow{font-size:34px;font-weight:900;color:#555;text-shadow:1px 1px #eee}.sprite{width:73%;height:73%;object-fit:contain;image-rendering:pixelated;pointer-events:none;display:block}.atlas{background-image:var(--atlas);background-repeat:no-repeat;aspect-ratio:1}.glyph{font:700 10px Unifont,monospace;text-align:center;line-height:1.1;overflow:hidden;max-width:90%;text-overflow:ellipsis;pointer-events:none}.inv{margin-top:9px;border:1px solid #a1a5a0;padding:10px;background:#bdbfba;color:#222}.invgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--inv-size,36px),1fr));gap:3px;margin-top:8px;min-height:48px;max-height:clamp(240px,40vh,495px);overflow:auto;scrollbar-gutter:stable;padding:2px}.invgrid .slot{max-width:65px}.nowrap{white-space:nowrap}.importfiles{margin-top:8px;overflow-wrap:anywhere}.page-controls{margin-top:9px}.page-controls select{min-height:29px;padding:3px 5px}.game-links a{margin-left:10px;color:#e3eedc}.game-links strong{font-size:12px;color:#b9d4b3}.drag-chip{position:fixed;z-index:1000;pointer-events:none;width:46px;height:46px;display:grid;place-items:center;background:#3b5538ed;color:white;box-shadow:inset 2px 2px #9cc196;outline:2px solid white;border-radius:3px}.drop-hover{outline:3px solid #e9ff8a!important;outline-offset:-3px;background:#849d70!important}.drop-good{box-shadow:inset 0 0 0 2px #84ab6b}.flow{display:grid;grid-template-columns:repeat(3,1fr);margin:14px 0 0;gap:8px}.flow-part{min-height:56px;display:flex;align-items:center;gap:9px;padding:8px 11px;border:1px solid var(--edge);background:var(--panel);border-radius:5px}.flow-part.now{background:var(--soft);border-color:#689665}.flow-part small{display:block}.stepNo{min-width:26px;width:26px;height:26px;display:grid;place-items:center;background:#e3e9e0;border-radius:3px;color:#2f4d30;font-weight:800}.flow-part.now .stepNo{background:#3e7442;color:white}.aside-group{margin-top:14px;padding-top:10px;border-top:1px solid var(--edge)}.aside-group h3{font-size:13px;margin:0 0 8px;color:var(--quiet)}.result-stack{display:grid;justify-items:center;gap:3px}.result-stack>span{font-size:11px;font-weight:700;color:#454e42}.masthints{white-space:normal}@media(max-width:630px){.flow-part small{display:none}.flow-part{padding:5px;gap:4px;min-height:42px;font-size:12px}.stepNo{width:21px;height:21px;min-width:21px}.game-links{justify-content:flex-end}}.inv-group{grid-column:1/-1;padding:2px 3px;margin-top:2px;font-weight:700;font-size:11px;line-height:1.25;color:#344633;background:#ced2c8;border-radius:2px}.creative-filter{margin-top:8px}.creative-filter select{min-height:29px;padding:3px 6px;max-width:100%}#moreRecipes{width:100%;margin-bottom:8px} [hidden]{display:none!important}.work-status,.pack-report{background:var(--soft);padding:7px 9px;border-radius:3px;line-height:1.45;font-size:12px;color:var(--quiet);overflow-wrap:anywhere}.work-status{margin:8px 0 0}.work-status[data-state=warn]{background:#f8efda;color:#705321}.pack-report{white-space:pre-wrap;max-height:220px;overflow:auto}.locale-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(100%)}#locale{color:#223522;background:#e4efdf;font-size:14px}.slot.armed{outline:3px solid #3c713c;outline-offset:-3px;background:#a6c5a1}.slot.sweep-slot{background:#acc6a0!important;outline:2px solid #f3ffc5;outline-offset:-3px}.zone,[data-recipe] .tiny{direction:ltr}html[dir=rtl] .layout{direction:ltr}html[dir=rtl] .layout>.card{direction:rtl}html[dir=rtl] #rid,html[dir=rtl] #ingredient,html[dir=rtl] #preview{direction:ltr} .drag-origin{opacity:.45}.ui-drag{cursor:grabbing;user-select:none}.slot,.row{touch-action:pan-y}.rows .repo-save{border:1px dashed #91a28d;color:#536c50;padding:9px;text-align:center;border-radius:4px;font-size:12px}.drag-header{cursor:grab}.source-list{padding:0;list-style:none;max-height:175px;overflow:auto}.source-list li{padding:4px 0;border-bottom:1px solid var(--edge);display:flex;flex-wrap:wrap;align-items:center;gap:5px}.source-list li strong{margin-right:5px;overflow-wrap:anywhere}.source-list li button{font-size:11px;padding:3px 6px}.slot:focus-visible,.row:focus-visible{outline:2px solid #254d29;outline-offset:-2px}.invgrid .slot{width:100%;height:auto;min-height:34px;aspect-ratio:1}.invgrid .chosen{outline:2px solid #233c25;outline-offset:-2px;background:#b3cba9}.pager{margin-top:8px}.sub{margin-top:14px}.sub summary{cursor:pointer;font-weight:700;font-size:13px;padding:6px 0}.slim{margin:6px 0 0}.error{color:#8f2921}.feedback{padding:9px 10px;background:#fff7da;border:1px solid #e1cf8f;margin-top:10px;font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere}.feedback:empty{display:none}.rows{display:grid;gap:7px;margin:12px 0;max-height:48vh;overflow:auto}.row{display:grid;grid-template-columns:auto auto 1fr auto;align-items:center;gap:8px;border:1px solid var(--edge);background:var(--panel);padding:8px;min-height:56px;cursor:pointer;border-radius:4px}.row.on{background:var(--soft);border-color:#699768}.row:focus-visible{outline:2px solid var(--green)}.row strong,.row small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.tiny{display:grid;grid-template-columns:repeat(3,11px);background:#929790}.tiny i{width:11px;height:11px;display:grid;place-items:center;border:1px solid #70776e;color:white;font-size:7px;font-style:normal}.tiny i .sprite{width:9px;height:9px}.tiny i .atlas{background-image:var(--atlas);background-repeat:no-repeat;aspect-ratio:1}.glyph{font-size:6px}.miniout{position:relative;height:30px;width:30px;background:#929790;display:grid;place-items:center;color:white}.miniout .num{font-size:10px;bottom:0;right:2px}.blank{padding:16px;border:1px dashed #aab0a6;color:var(--quiet);font-size:13px}.drop{display:block;border:1px dashed #a2a89d;background:#e1e4dc;color:#40543d;padding:10px;border-radius:3px;text-align:center;font-size:12px;margin-top:10px}.drop.hot,.rows.hot{outline:2px dashed #49834b;outline-offset:1px}footer{padding:17px 0 0;color:var(--quiet);font-size:12px}a{color:#316635}kbd{font-size:11px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(100%)}.danger{color:#8f2921}hr{border:0;border-top:1px solid var(--edge);margin:13px 0}@media(max-width:850px){.layout{grid-template-columns:minmax(0,1fr)}.rows{max-height:38vh}}@media(max-width:470px){.shell{padding-right:10px;padding-left:10px}.body{padding:10px}.bench{padding:10px 8px}.zone{gap:8px}.slot.result{--slot:50px}.cells{grid-template-columns:repeat(var(--cols),min(var(--slot),17vw))}.cells .slot{width:min(var(--slot),17vw);height:min(var(--slot),17vw)}.badge{font-size:11px;padding:5px}.mast .caption{letter-spacing:0}}
+*{box-sizing:border-box}html{color-scheme:light}body{--page:#ededeb;--panel:#fff;--edge:#d1d1ca;--ink:#222b22;--quiet:#586255;--green:#326c37;--soft:#e8f1e4;--slot:56px;margin:0;background:var(--page);color:var(--ink);font:15px Unifont,system-ui,sans-serif}.shell{max-width:1500px;margin:auto;padding:0 24px 24px}.mast{background:#202c22;color:#fff;border-bottom:5px solid #4d8145}.mast .shell{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:18px;padding-bottom:18px}.brand{display:flex;align-items:center;gap:13px}.mast h1{margin:2px 0;font-size:clamp(19px,3vw,27px);letter-spacing:.02em}.caption{font-size:11px;color:#c1d2bd;letter-spacing:.12em;font-weight:700}.badge{background:#314432;border:1px solid #62815d;color:#e1eddb;padding:7px 10px;white-space:nowrap;font:700 12px Unifont,monospace}.layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(300px,1fr);gap:18px;margin-top:20px;align-items:start}.card{background:var(--panel);border:1px solid var(--edge);border-radius:6px;overflow:hidden;box-shadow:0 2px 0 #0001}.bar{padding:14px 16px;background:var(--soft);border-bottom:1px solid var(--edge);display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.bar h2{font-size:16px;margin:0}.body{padding:16px}.line{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.between{justify-content:space-between}.line>*{min-width:0}.grow{flex:1}.muted,small{color:var(--quiet);font-size:12px;line-height:1.55}.label{display:block;font-weight:700;font-size:12px;margin-bottom:5px;color:var(--quiet)}button,input,select,textarea{font:inherit;color:inherit}button,select{cursor:pointer}button,.button{border:1px solid #888d85;background:#dedfda;box-shadow:inset 0 2px #fff9,inset 0 -2px #a3a7a1;padding:7px 10px;border-radius:3px;font-size:13px;font-weight:700}button:hover,.button:hover{background:#edf0ea;border-color:#3b713c}button.green{color:#fff;background:#407842;border-color:#28522b;box-shadow:inset 0 2px #ffffff40,inset 0 -2px #203d24}button.green:hover{background:#4c8a4e}button[disabled]{opacity:.5;cursor:default}button.active{outline:2px solid #3c7745;outline-offset:-2px;background:#e6f3df}input:not([type=checkbox]):not([type=range]),select,textarea{padding:7px 8px;background:var(--panel);border:1px solid #aaafa7;border-radius:3px;min-height:34px}input[type=number]{max-width:85px}input[type=range]{width:96px;accent-color:#38723e}textarea{width:100%;height:145px;resize:vertical;font:12px Unifont,monospace;tab-size:2}.bench{background:#c6c6c6;border:2px solid #252525;box-shadow:inset 3px 3px #fff,inset -3px -3px #575757;margin:14px 0;padding:14px 17px 18px;color:#242424}.bench h3{margin:0 0 13px;font-size:14px}.zone{display:flex;align-items:center;justify-content:center;gap:clamp(8px,3vw,29px);min-height:calc(var(--slot) + 20px);padding:6px 0 13px}.cells{display:grid;grid-template-columns:repeat(var(--cols),var(--slot));gap:0}.slot{width:var(--slot);height:var(--slot);padding:0;border:0;border-radius:0;background:#8b8b8b;color:white;box-shadow:inset 2px 2px #373737,inset -2px -2px #fff;position:relative;display:grid;place-items:center;min-width:0}.slot:hover,.slot.target{background:#a5bba0}.slot.target{outline:2px solid #385c33;outline-offset:-3px}.slot.result{--slot:66px}.slot .num,.miniout .num{position:absolute;right:4px;bottom:2px;font:700 13px Unifont,monospace;text-shadow:1px 2px #242424;color:white}.arrow{font-size:34px;font-weight:900;color:#555;text-shadow:1px 1px #eee}.sprite{width:73%;height:73%;object-fit:contain;image-rendering:pixelated;pointer-events:none;display:block}.atlas{background-image:var(--atlas);background-repeat:no-repeat;aspect-ratio:1}.glyph{font:700 10px Unifont,monospace;text-align:center;line-height:1.1;overflow:hidden;max-width:90%;text-overflow:ellipsis;pointer-events:none}.inv{margin-top:9px;border:1px solid #a1a5a0;padding:10px;background:#bdbfba;color:#222}.invgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--inv-size,36px),1fr));gap:3px;margin-top:8px;min-height:48px;max-height:clamp(240px,40vh,495px);overflow:auto;scrollbar-gutter:stable;padding:2px}.invgrid .slot{max-width:65px}.nowrap{white-space:nowrap}.importfiles{margin-top:8px;overflow-wrap:anywhere}.page-controls{margin-top:9px}.page-controls select{min-height:29px;padding:3px 5px}.game-links a{margin-left:10px;color:#e3eedc}.game-links strong{font-size:12px;color:#b9d4b3}.drag-chip{position:fixed;z-index:1000;pointer-events:none;width:46px;height:46px;display:grid;place-items:center;background:#3b5538ed;color:white;box-shadow:inset 2px 2px #9cc196;outline:2px solid white;border-radius:3px}.drop-hover{outline:3px solid #e9ff8a!important;outline-offset:-3px;background:#849d70!important}.drop-good{box-shadow:inset 0 0 0 2px #84ab6b}.flow{display:grid;grid-template-columns:repeat(3,1fr);margin:14px 0 0;gap:8px}.flow-part{min-height:56px;display:flex;align-items:center;gap:9px;padding:8px 11px;border:1px solid var(--edge);background:var(--panel);border-radius:5px}.flow-part.now{background:var(--soft);border-color:#689665}.flow-part small{display:block}.stepNo{min-width:26px;width:26px;height:26px;display:grid;place-items:center;background:#e3e9e0;border-radius:3px;color:#2f4d30;font-weight:800}.flow-part.now .stepNo{background:#3e7442;color:white}.aside-group{margin-top:14px;padding-top:10px;border-top:1px solid var(--edge)}.aside-group h3{font-size:13px;margin:0 0 8px;color:var(--quiet)}.result-stack{display:grid;justify-items:center;gap:3px}.result-stack>span{font-size:11px;font-weight:700;color:#454e42}.masthints{white-space:normal}@media(max-width:630px){.flow-part small{display:none}.flow-part{padding:5px;gap:4px;min-height:42px;font-size:12px}.stepNo{width:21px;height:21px;min-width:21px}.game-links{justify-content:flex-end}}.inv-group{grid-column:1/-1;padding:2px 3px;margin-top:2px;font-weight:700;font-size:11px;line-height:1.25;color:#344633;background:#ced2c8;border-radius:2px}.creative-filter{margin-top:8px}.creative-filter select{min-height:29px;padding:3px 6px;max-width:100%}#moreRecipes{width:100%;margin-bottom:8px} [hidden]{display:none!important}.work-status,.pack-report{background:var(--soft);padding:7px 9px;border-radius:3px;line-height:1.45;font-size:12px;color:var(--quiet);overflow-wrap:anywhere}.work-status{margin:8px 0 0}.work-status[data-state=warn]{background:#f8efda;color:#705321}.pack-report{white-space:pre-wrap;max-height:220px;overflow:auto}.locale-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(100%)}#locale{color:#223522;background:#e4efdf;font-size:14px}.slot.armed{outline:3px solid #3c713c;outline-offset:-3px;background:#a6c5a1}.slot.sweep-slot{background:#acc6a0!important;outline:2px solid #f3ffc5;outline-offset:-3px}.zone,[data-recipe] .tiny{direction:ltr}html[dir=rtl] .layout{direction:ltr}html[dir=rtl] .layout>.card{direction:rtl}html[dir=rtl] #rid,html[dir=rtl] #ingredient,html[dir=rtl] #preview{direction:ltr} .drag-origin{opacity:.45}.ui-drag{cursor:grabbing;user-select:none}.slot,.row{touch-action:pan-y}.rows .repo-save{border:1px dashed #91a28d;color:#536c50;padding:9px;text-align:center;border-radius:4px;font-size:12px}.drag-header{cursor:grab}.source-list{padding:0;list-style:none;max-height:175px;overflow:auto}.source-list li{padding:4px 0;border-bottom:1px solid var(--edge);display:flex;flex-wrap:wrap;align-items:center;gap:5px}.source-list li strong{margin-right:5px;overflow-wrap:anywhere}.source-list li button{font-size:11px;padding:3px 6px}.slot:focus-visible,.row:focus-visible{outline:2px solid #254d29;outline-offset:-2px}.invgrid .slot{width:100%;height:auto;min-height:34px;aspect-ratio:1}.invgrid .chosen{outline:2px solid #233c25;outline-offset:-2px;background:#b3cba9}.pager{margin-top:8px}.sub{margin-top:14px}.sub summary{cursor:pointer;font-weight:700;font-size:13px;padding:6px 0}.slim{margin:6px 0 0}.error{color:#8f2921}.feedback{padding:9px 10px;background:#fff7da;border:1px solid #e1cf8f;margin-top:10px;font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere}.feedback:empty{display:none}.rows{display:grid;gap:7px;margin:12px 0;max-height:48vh;overflow:auto}.row{display:grid;grid-template-columns:auto auto 1fr auto;align-items:center;gap:8px;border:1px solid var(--edge);background:var(--panel);padding:8px;min-height:56px;cursor:pointer;border-radius:4px}.row.on{background:var(--soft);border-color:#699768}.row:focus-visible{outline:2px solid var(--green)}.row strong,.row small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.tiny{display:grid;grid-template-columns:repeat(3,11px);background:#929790}.tiny i{width:11px;height:11px;display:grid;place-items:center;border:1px solid #70776e;color:white;font-size:7px;font-style:normal}.tiny i .sprite{width:9px;height:9px}.tiny i .atlas{background-image:var(--atlas);background-repeat:no-repeat;aspect-ratio:1}.glyph{font-size:6px}.miniout{position:relative;height:30px;width:30px;background:#929790;display:grid;place-items:center;color:white}.miniout .num{font-size:10px;bottom:0;right:2px}.blank{padding:16px;border:1px dashed #aab0a6;color:var(--quiet);font-size:13px}.drop{display:block;border:1px dashed #a2a89d;background:#e1e4dc;color:#40543d;padding:10px;border-radius:3px;text-align:center;font-size:12px;margin-top:10px}.drop.hot,.rows.hot{outline:2px dashed #49834b;outline-offset:1px}footer{padding:17px 0 0;color:var(--quiet);font-size:12px}a{color:#316635}kbd{font-size:11px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(100%)}.danger{color:#8f2921}hr{border:0;border-top:1px solid var(--edge);margin:13px 0}@media(max-width:850px){.layout{grid-template-columns:minmax(0,1fr)}.rows{max-height:38vh}}@media(max-width:470px){.shell{padding-right:10px;padding-left:10px}.body{padding:10px}.bench{padding:10px 8px}.zone{gap:8px}.slot.result{--slot:50px}.cells{grid-template-columns:repeat(var(--cols),min(var(--slot),17vw))}.cells .slot{width:min(var(--slot),17vw);height:min(var(--slot),17vw)}.badge{font-size:11px;padding:5px}.mast .caption{letter-spacing:0}}
 /* GNU Unifont 13.0.06 via @fontsource/unifont 5.3.1
 Copyright © 1998-2021 Roman Czyborra, Paul Hardy, Qianqian Fang, Andrew Miller, Johnnie Weaver, David Corbett, Nils Moskopp, Rebecca Bettencourt, et al.
 The SIL Open Font License version 1.1 is copied below, and is also
@@ -183,7 +183,7 @@ body,body *{font-family:Unifont,system-ui,sans-serif}
 @media(max-width:760px){
  .mast .shell{padding-block:12px}
  .mast .brand{flex:1;gap:8px}
- .mast .logo{flex:none;width:32px;height:32px}
+
  .game-links{order:3;justify-content:space-between;gap:5px}
  .game-links a{margin-left:0;overflow-wrap:anywhere}
  #openPrefs{margin:0}
@@ -196,15 +196,181 @@ body,body *{font-family:Unifont,system-ui,sans-serif}
  .game-links a{font-size:13px}
  #locale{max-width:34vw}
 }
+/* Surface colours are independent of the page surround. */
+body{
+ --surround:#e7e5db;--panel:#fcfbf7;--ink:#242722;--quiet:#50574e;--edge:#b8bcb0;--soft:#e7eddf;
+ --primary:#397c24;--lit:#428329;--on:#fff;--low:#245419;--focus:#2c7023;
+ --rail:#262d27;--railText:#fff;--rim:#373a30;--board:#d6d5cc;--tray:#c3c5b8;--cell:#95968c;
+ --key:#efefe8;--keyLine:#696e61;--shine:#fff;--shade:#aaa99c;--field:white;--radius:1px;
+ background:var(--custom-page,var(--surround));color:var(--ink);accent-color:var(--primary)
+}
+body[data-skin=light]{
+ --surround:#e5e8eb;--panel:#fff;--soft:#eff2f5;--edge:#c6cbd0;--ink:#202730;--quiet:#515d6a;
+ --primary:#3f546b;--lit:#536e8a;--low:#223449;--focus:#284d74;--rail:#303841;--rim:#a0aab3;
+ --board:#edf0f3;--tray:#e1e5e9;--cell:#b5bec7;--shade:#bdc6cb;--key:#f6f7f9;--keyLine:#a8b2bd;--radius:7px
+}
+body:is([data-skin=dark],[data-skin=cs],[data-skin=end]){
+ color-scheme:dark;--surround:#151618;--panel:#25272b;--ink:#f1f2f4;--quiet:#c0c6cf;--edge:#50545c;--soft:#363940;
+ --primary:#c5d0da;--lit:#eff5fc;--low:#7d8997;--on:#181d24;--focus:#cdddf1;
+ --rail:#191b1e;--rim:#0e1013;--board:#33363b;--tray:#292c30;--cell:#505359;
+ --key:#41454c;--keyLine:#656974;--shine:#ffffff28;--shade:#0006;--field:#191c20;--radius:5px
+}
+body[data-skin=cs]{
+ --surround:#141d2a;--panel:#202c3d;--soft:#303f51;--edge:#43556b;--rail:#111d2c;
+ --primary:#ffb032;--lit:#ffcb6e;--low:#bd7219;--focus:#ffc25e;--board:#2c3a4d;--tray:#202c3d;--cell:#43546a;
+ --key:#394b62;--keyLine:#607289;--field:#152030;--radius:0px
+}
+body[data-skin=end]{
+ --surround:#191425;--panel:#2a233b;--soft:#403354;--edge:#615275;--rail:#1b1527;
+ --primary:#ceacf9;--lit:#e6cffd;--low:#8664b1;--focus:#d7baff;--board:#372e49;--tray:#2c243b;--cell:#534568;
+ --key:#493b60;--keyLine:#776097;--field:#20192e;--radius:3px
+}
+
+.layout{gap:20px;margin-top:18px}
+.mast{background:var(--rail);border-bottom:4px solid var(--primary)}
+body[data-skin=vanilla] .mast{
+ background:linear-gradient(90deg,#151e1dfa 0%,#182223dd 22%,#1a251e1c 39%,#18221d15 47%,#182321e6 64%,#151d1cfa 100%),url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iNDgiIHZpZXdCb3g9IjAgMCA2NDAgNDgiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiIHNoYXBlLXJlbmRlcmluZz0iY3Jpc3BFZGdlcyI+CjxkZWZzPgo8bGluZWFyR3JhZGllbnQgaWQ9InNreSIgeDI9IjAiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjNTI4NGFkIi8+PHN0b3Agb2Zmc2V0PSIuOCIgc3RvcC1jb2xvcj0iI2ZmY2U4YiIvPjwvbGluZWFyR3JhZGllbnQ+CjxnIGlkPSJ0cmVlIj48cGF0aCBmaWxsPSIjMjUzYTMxIiBkPSJNNCAwaDN2NGgydjRoMnYzSDl2MmgzdjRIN3Y1SDR2LTVIMHYtNGgydi0ySDBWOGgyVjRoMnoiLz48cGF0aCBmaWxsPSIjMzg1NjM3IiBkPSJNNCAwaDJ2NUg0djNIMlY0aDJ6TTAgOWg1djJIMHptMCA1aDR2MkgweiIvPjwvZz4KPGcgaWQ9Im9hayI+PHBhdGggZmlsbD0iIzQ3MzMyNyIgZD0iTTcgN2gzdjE0SDd6Ii8+PHBhdGggZmlsbD0iIzI0NGEzNiIgZD0iTTAgNGgzVjBoMTJ2NWgzdjhIMHoiLz48cGF0aCBmaWxsPSIjNTA3MzMyIiBkPSJNMCA0aDNWMGgxMXYyaC00djJINnYzSDB6Ii8+PC9nPgo8L2RlZnM+CjxwYXRoIGZpbGw9InVybCgjc2t5KSIgZD0iTTAgMGg2NDB2NDhIMHoiLz4KPHBhdGggZmlsbD0iI2ZmZGQ4YyIgb3BhY2l0eT0iLjQiIGQ9Ik0yNzEgNWgyMHYyMGgtMjB6Ii8+PHBhdGggZmlsbD0iI2ZmZjZjNiIgZD0iTTI3NSA5aDEydjEyaC0xMnoiLz4KPHBhdGggZmlsbD0iI2ZmZWVkMiIgb3BhY2l0eT0iLjY2IiBkPSJNMTEwIDhoNTVWNmg5djJoMTl2MmgtODN6TTIwMiAxM2gxOFY5aDEydjJoN3YyaDE0djJoLTUxek0zMDcgN2gyMlY0aDIxdjNoMjh2M2gtNzF6TTM4NiAxM2g0NHYzaC00NHoiLz4KPHBhdGggZmlsbD0iIzgzOGZhMSIgZD0iTTAgMTloMTAyVjhoOTB2MTBoMzV2M2gxNHY0aDExdjNoNDZ2LTRoOXYtNWg3di01aDhWOWgxM3Y2aDh2NWg5djVoMTd2LThoMTl2LTdoOTR2MTJoMTU4djI2SDB6Ii8+CjxwYXRoIGZpbGw9IiNmZmVhZDAiIGQ9Ik0zMDcgMTloN3YtNWg4VjloMTN2Nmg4djVoLTl2LTNoLTV2LTNoLTR2M2gtNXYzaC02djJoLTd6Ii8+CjxwYXRoIGZpbGw9IiM1Mjc1NzEiIGQ9Ik0wIDEwaDE3MXY3aDE3djRoMjJ2NGgyMHY0aDE5djRoMTB2NGgzMHYtNmgxMnYtNGg4di0zaDl2NGgxMHY0aDE5di04aDE3di01aDM4di02aDIzOHYzNUgweiIvPgo8cGF0aCBmaWxsPSIjNzI5NTQyIiBkPSJNMCAyMmgyMDB2NGgxMnY1aDE2djVoMjB2Nmg1NHYtNWgyNnYtM2gyOHYtNWg0NXYtNWgyMzl2MjRIMHoiLz4KPHBhdGggZmlsbD0iIzQ1NjQzNCIgZD0iTTAgMjRoMjAwdjRoMTJ2NWgxNnY1aDIwdjZoNTR2LTVoMjZ2LTNoMjh2LTVoNDV2LTVoMjM5djIySDB6Ii8+CjxwYXRoIGZpbGw9IiM3OTlkYWEiIGQ9Ik0yNDkgNDFoNDd2MmgtMTF2MmgyNHYzaC01NnYtMmgxNnYtM2gtMjB6Ii8+CjxwYXRoIGZpbGw9IiNmZmRiOTMiIGQ9Ik0yNzUgNDFoMTB2MWgtMTB6bS0zIDNoOHYxaC04eiIvPgo8dXNlIGhyZWY9IiN0cmVlIiB4PSIxODAiIHk9IjQiLz48dXNlIGhyZWY9IiN0cmVlIiB4PSIxOTQiIHk9IjEwIi8+PHVzZSBocmVmPSIjdHJlZSIgeD0iMjE3IiB5PSIxNiIvPjx1c2UgaHJlZj0iI3RyZWUiIHg9IjIyNyIgeT0iMjEiLz48dXNlIGhyZWY9IiNvYWsiIHg9IjMxNSIgeT0iMjAiLz48dXNlIGhyZWY9IiN0cmVlIiB4PSIzNDYiIHk9IjE2Ii8+PHVzZSBocmVmPSIjdHJlZSIgeD0iMzY0IiB5PSIxMSIvPjx1c2UgaHJlZj0iI3RyZWUiIHg9IjM3NyIgeT0iNSIvPgo8cGF0aCBmaWxsPSIjMjMzYjJhIiBkPSJNMCAyNWgxOTB2N2gxNnY1aDE3djRoMTd2M2gxOHY0SDB6bTMyMSAyM3YtNGgyMnYtNGgyMHYtNWgxNXYtN2g0MHYtNGgyMjJ2MjR6Ii8+Cjwvc3ZnPgo=") center bottom/auto 100% no-repeat #151d1c;
+ border-color:#74aa39;box-shadow:0 3px #314923
+}
+body[data-skin=cs] .mast{background:repeating-linear-gradient(117deg,transparent 0 30px,#ffffff06 30px 32px),linear-gradient(117deg,#111d2b 38%,#36445b 38% 47%,#ffb032 47% 48%,#223147 48% 51%,#121c2b 51%)}
+body[data-skin=end] .mast{background:radial-gradient(ellipse at 45% 110%,#754d95,transparent 50%),#1c1529}
+.cube{width:51px;flex:none;filter:drop-shadow(0 3px #121413)}
+.mast .brand{gap:14px}
+.mast h1{text-shadow:0 3px #0008;letter-spacing:.025em}
+.mast .caption{letter-spacing:.17em;font-size:12px;color:#e3efda}
+.badge{background:#0005;color:#fff;border:1px solid #ffffff50}
+.game-links :is(a,strong){color:#f4f4ef}
+#locale,#openPrefs{background:#f6f6ed;color:#20271e;border:1px solid #141810;box-shadow:inset 0 -3px #0002}
+#openPrefs:hover{background:#fff}
+.card,#preferences,.bench,.inv,.flow-part,.stepNo,.row,.drop,.work-status,.pack-report,.inv-group,.blank,.rows .repo-save{border-radius:var(--radius)}
+.card,#preferences{border:2px solid var(--rim);box-shadow:0 4px #0002}
+.bar,.prefHead{background:var(--rail);color:var(--railText);border:0;padding-block:11px}
+.bar h2,.aside-group h3,.inv>.line>strong{display:flex;align-items:center;gap:9px}
+.bar h2{font-size:18px}
+.headingIcon{width:26px;height:26px;display:grid;place-items:center;filter:drop-shadow(0 2px #0003)}
+.headingIcon .sprite{width:100%;height:100%}
+.aside-group .headingIcon,.inv .headingIcon{width:20px;height:20px}
+.aside-group h3{color:var(--ink);font-size:15px;margin-bottom:10px}
+.aside-group{padding-top:14px}
+.bar .muted{color:#e3e4e2}
+.bar .line{max-width:100%}
+#kind{max-width:100%}
+.flow{margin-top:20px;gap:10px}
+.flow-part{border:1px solid var(--edge);box-shadow:0 2px #0002;gap:12px}
+.flow-part.now{border-color:var(--focus);box-shadow:inset 0 -3px var(--primary),0 2px #0002}
+.stepNo{color:var(--ink);background:var(--soft);width:30px;min-width:30px;height:30px}
+.flow-part.now .stepNo{background:var(--primary);color:var(--on)}
+.flow-part strong{font-size:16px}
+.flow-part small,.muted,.label,.work-status,.drop{font-size:13px}
+button:not(.slot),.button{
+ color:var(--ink);background:var(--key);border:1px solid var(--keyLine);border-radius:var(--radius);
+ box-shadow:inset 0 2px var(--shine),inset 0 -3px var(--shade);font-size:14px;min-height:34px
+}
+button:not(.slot):not(:disabled):hover{border-color:var(--focus);background:color-mix(in srgb,var(--key),var(--focus) 14%)}
+button.green,button.active,.prefNav button[aria-pressed=true]{
+ color:var(--on);background:var(--primary);border:1px solid var(--low);outline:0;
+ box-shadow:inset 0 2px #fff4,inset 0 -4px var(--low)
+}
+button.green:not(:disabled):hover,button.active:not(:disabled):hover,.prefNav button[aria-pressed=true]:hover{background:var(--lit);color:var(--on)}
+body[data-skin=vanilla] button.green{font-size:15px;text-shadow:1px 2px #20441e;min-height:38px}
+body[data-skin=cs] :is(.bar h2,.mast h1){font-style:italic}
+body[data-skin=cs] .bar{border-inline-start:5px solid var(--primary)}
+body[data-skin=light] :is(.bar,.prefHead){background:#e8edf2;color:var(--ink)}
+body[data-skin=light] .bar .muted{color:var(--quiet)}
+body:is([data-skin=dark],[data-skin=light]) button:not(.slot){box-shadow:0 1px 2px #0002}
+button:not(.slot):not(:disabled):active{box-shadow:inset 0 2px #0003;translate:0 1px}
+input:not([type=checkbox]):not([type=range]),select,textarea{color:var(--ink);background:var(--field);border-color:var(--keyLine);border-radius:var(--radius)}
+input::placeholder,textarea::placeholder{color:var(--quiet);opacity:.88}
+input[type=range],#preferences input{accent-color:var(--primary)}
+#preferences label:hover{background:var(--soft)}
+#closePrefs{color:var(--ink)}
+#preferences::backdrop{background:#10131899}
+body :is(button,input,textarea,select,summary,.row):focus-visible{outline:2px solid var(--focus)!important;outline-offset:2px}
+.bar :focus-visible,.mast :focus-visible{outline-color:#ffe582!important}
+.bench{background:var(--board);border:2px solid var(--rim);color:var(--ink);box-shadow:inset 3px 3px var(--shine),inset -3px -3px var(--shade)}
+.bench h3{margin:0;font-size:16px}
+#zone{padding:23px 0 4px}
+#stations{color:var(--ink);opacity:.85;text-align:center;margin-bottom:12px}
+#resultCaption,.inv,#processing .label,#processing small,.bench .muted,.arrow{color:var(--ink)}
+.arrow{text-shadow:0 2px var(--shine)}
+.inv,#processing:not([hidden]){background:var(--tray);border:1px solid var(--keyLine);box-shadow:inset 0 2px var(--shine)}
+.inv-group{background:var(--soft);color:var(--ink);padding:4px 7px;font-size:13px}
+.slot,.miniout,.tiny{background:var(--cell)}
+.slot{box-shadow:inset 2px 2px #0008,inset -2px -2px var(--shine)}
+.slot:hover,.slot.armed,.slot.target,.invgrid .chosen{background:color-mix(in srgb,var(--primary),var(--field) 55%);outline:2px solid var(--focus);outline-offset:-3px}
+.slot.result{outline:2px solid var(--keyLine);outline-offset:1px}
+.slot.result.armed{outline:3px solid var(--focus)}
+.slot .sprite{width:79%;height:79%}
+.invgrid{gap:2px}
+.row.on{border-color:var(--focus);box-shadow:inset 3px 0 var(--primary)}
+.row:hover{border-color:var(--focus)}
+.row button{min-width:32px}
+.row button:hover{color:#fff!important;background:#a12e24!important}
+.drop,.rows .repo-save{background:var(--soft);border-color:var(--keyLine);color:var(--ink)}
+.feedback{color:#483b17}
+.error,.danger{color:#b42420}
+body:is([data-skin=dark],[data-skin=end],[data-skin=cs]) :is(.error,.danger){color:#ffa49e}
+a{color:var(--focus)}
+footer{margin-top:18px;padding:12px 14px;background:var(--panel);border:1px solid var(--edge);color:var(--quiet)}
+/* Palette controls */
+#displayPrefs fieldset{padding:0;margin:10px 0 14px;min-width:0;border:0}
+#displayPrefs legend{padding:0;margin-bottom:6px;font-weight:bold}
+.skins{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.skins button{display:grid;grid-template-rows:36px auto;align-items:center;gap:5px;font-size:13px;line-height:1.1;padding:5px;box-shadow:none}
+.skins i{display:block;background:linear-gradient(var(--sample),var(--sample)) 50% 83%/70% 6px no-repeat,linear-gradient(var(--top) 30%,var(--base) 30%);border:1px solid #0004;height:100%}
+.swatches{display:grid;grid-template-columns:repeat(9,1fr);gap:7px}
+.swatches button{background:var(--swatch);aspect-ratio:1;padding:0;min-height:0;box-shadow:inset 0 0 0 2px #fff3;border:1px solid #8888}
+.swatches button:not(:disabled):hover{background:var(--swatch);transform:scale(1.08)}
+#displayPrefs button[aria-pressed=true]{outline:2px solid var(--focus);outline-offset:1px}
+.swatches button[aria-pressed=true]::after{content:'✓';color:#fff;background:#1a222a;border-radius:50%;display:inline-grid;place-items:center;width:18px;height:18px;font: bold 13px system-ui}
+#bgName{font-weight:400;color:var(--quiet);margin-inline-start:8px}
+@media(max-width:760px){
+ .mast .brand{gap:8px}.cube{width:37px}
+ body[data-skin=vanilla] .mast{background-size:auto,auto 100%;background-position:center,34% bottom}
+ .mast .caption{font-size:10px}
+ .flow{gap:5px;margin-top:13px}.flow-part{padding:6px;gap:6px;min-height:44px}.stepNo{min-width:21px;width:21px;height:23px}
+ .flow-part strong{font-size:13px}.layout{margin-top:12px}
+}
+@media(max-width:480px){
+ .skins{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+ .swatches{grid-template-columns:repeat(5,1fr);gap:8px}
+ .swatches button{aspect-ratio:auto;height:30px}
+ .bar{padding:10px}.bar h2{font-size:16px}
+ button:not(.slot){font-size:13px}
+ .flow-part{flex-direction:column;align-items:center;text-align:center;gap:3px}
+}
+.tagMark,.optionMark{display:grid;place-items:center;background:#273428;color:#fffce6;pointer-events:none;line-height:1;font-weight:bold}
+.slot .tagMark,.slot .optionMark,.drag-chip .tagMark{position:absolute;left:2px;top:2px;font-size:15px;min-width:15px;padding:1px 2px;box-shadow:0 1px 0 #fff6}
+.slot .tagMark:only-child{position:static;font-size:22px;padding:2px 5px}
+.tiny .tagMark:not(:only-child),.tiny .optionMark{display:none}
+.row.drop-hover{outline:none!important;background:var(--soft)!important;box-shadow:inset 0 4px var(--focus)}
+.row.drop-hover.insertAfter{box-shadow:inset 0 -4px var(--focus)}
+.row.drop-hover .muted{color:var(--ink)}
+#locale,#openPrefs{color-scheme:light}
+#openPrefs:hover{color:#21261f}
+#preferences .swatches button[aria-pressed=true]::after{color:white}
+@media(max-width:1100px){
+ body[data-skin=vanilla] .mast .shell{background:#101a19a6}
+ .mast .brand h1{font-size:21px}
+}
 </style>
 </head>
-<body><header class="mast"><div class="shell"><div class="brand"><div class="logo" aria-hidden="true"></div><div><div class="caption">MINECRAFT JAVA · DATA PACKS</div><h1>合成数据包 Studio</h1></div></div><div class="line game-links"><span class="badge" id="verBadge">JAVA 26.4</span><a href="https://github.com/QianLieXian/minecraft-recipe-studio" target="_blank" rel="noopener">GitHub 源码</a><strong>v1.6.0</strong><label class="locale-label" for="locale">界面语言</label><select id="locale" aria-label="界面语言"><option value="auto">🌐 Auto</option><option value="zh">简体中文</option><option value="en">English</option><option value="es">Español</option><option value="hi">हिन्दी</option><option value="ar">العربية</option><option value="fr">Français</option><option value="ru">Русский</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="th">ไทย</option></select></div><button id="openPrefs" aria-label="设置" aria-haspopup="dialog"><svg width="17" height="17" aria-hidden="true" viewBox="0 0 16 16"><path fill="currentColor" fill-rule="evenodd" d="M6 0h4v2h2V1h2v2h1v2h-1v1h2v4h-2v2h1v2h-3v-1h-2v3H6v-3H4v1H1v-2h1v-2H0V6h2V4H1V2h3v1h2zM6 5v1H5v4h1v1h4v-1h1V6h-1V5z"/></svg><span>设置</span></button></div></header>
+<body><header class="mast"><div class="shell"><div class="brand"><svg viewBox="0 0 32 34" class="cube" aria-hidden="true" shape-rendering="crispEdges">
+<path fill="#151c13" d="M16 0 32 8v18l-16 8L0 26V8z"/>
+<path fill="#965b38" d="M2 9l14 7v16L2 25z"/><path fill="#603f30" d="M16 16l14-7v16l-14 7z"/>
+<path fill="#6d432e" d="M4 17l4 2v4l-4-2zm7 8 3 1v3l-3-1z"/><path fill="#c9905d" d="M8 22l3 1v3l-3-1zM2 21l2 1v2l-2-1z"/>
+<path fill="#986543" d="M19 24l3-1v3l-3 1zm6-5 4-2v4l-4 2z"/>
+<path fill="#70ae3d" d="M2 9l14 7v5l-4-2v3l-4-2v-4l-3-1v2l-3-2z"/><path fill="#427532" d="M16 16l14-7v6l-4 2v-2l-4 2v4l-3 2v-3l-3 1z"/>
+<path fill="#9cd858" d="M16 2 30 9l-14 7L2 9z"/><path fill="#6ab442" d="M6 9l4-2 4 2-4 2zm10-3 4-2 4 2-4 2zm-2 7 6-3 4 2-6 3z"/>
+</svg>
+<div><div class="caption">MINECRAFT JAVA · DATA PACKS</div><h1>合成数据包 Studio</h1></div></div><div class="line game-links"><span class="badge" id="verBadge">JAVA 26.4</span><a href="https://github.com/QianLieXian/minecraft-recipe-studio" target="_blank" rel="noopener">GitHub 源码</a><strong>v1.7.0</strong><label class="locale-label" for="locale">界面语言</label><select id="locale" aria-label="界面语言"><option value="auto">🌐 Auto</option><option value="zh">简体中文</option><option value="en">English</option><option value="es">Español</option><option value="hi">हिन्दी</option><option value="ar">العربية</option><option value="fr">Français</option><option value="ru">Русский</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="th">ไทย</option></select></div><button id="openPrefs" aria-label="设置" aria-haspopup="dialog"><svg width="17" height="17" aria-hidden="true" viewBox="0 0 16 16"><path fill="currentColor" fill-rule="evenodd" d="M6 0h4v2h2V1h2v2h1v2h-1v1h2v4h-2v2h1v2h-3v-1h-2v3H6v-3H4v1H1v-2h1v-2H0V6h2V4H1V2h3v1h2zM6 5v1H5v4h1v1h4v-1h1V6h-1V5z"/></svg><span>设置</span></button></div></header>
 <dialog id="preferences" aria-labelledby="settingsTitle">
  <div class="prefHead"><h2 id="settingsTitle">设置</h2><button id="closePrefs" aria-label="关闭">×</button></div>
  <div class="prefNav"><button data-section="displayPrefs" aria-pressed="true">显示</button><button data-section="safetyPrefs" aria-pressed="false">操作确认</button><button data-section="helpPrefs" aria-pressed="false">使用说明</button></div>
  <section id="displayPrefs">
   <label><span>界面语言</span><select id="prefLocale"></select></label>
-  <label><span>底色</span><select id="theme"><option value="white">暖白</option><option value="gray">石灰</option></select></label>
+  <fieldset><legend>界面主题</legend><div class="skins" id="skins"></div></fieldset>
+  <fieldset><legend><span>底色</span><span id="bgName" aria-live="polite"></span></legend><div class="swatches" id="swatches"></div></fieldset>
   <label><span>显示制作步骤</span><input type="checkbox" data-pref="flow"></label>
   <label><span>显示操作提示</span><input type="checkbox" data-pref="hints"></label>
   <label><span>骰子动画</span><input type="checkbox" data-pref="animate"></label>
@@ -264,7 +430,7 @@ body,body *{font-family:Unifont,system-ui,sans-serif}
 <p class="muted slim" id="sidebarStatus" role="status"></p><div class="drop" id="drop">拖入游戏 / 模组 JAR、数据包 ZIP 或 JSON<br>可一次拖多个文件，只在本机读取</div><details class="importfiles" id="sourceDetails"><summary>导入记录与版本 <span id="sourceCount">0</span></summary><ul id="assetSources" class="source-list"></ul><pre id="sourceReport" class="muted" style="white-space:pre-wrap"></pre></details></section>
 <section class="aside-group"><h3>下载与安装</h3><div class="line"><button id="exportPack" class="green grow">下载数据包 ZIP</button><button id="exportJson">单条 JSON</button><button id="exportProject">工程备份</button><button id="checkPack">检查配方</button></div><pre hidden id="packReport" class="pack-report" aria-live="polite"></pre>
 <p class="muted slim">工程 JSON 保留编辑状态；数据包放入存档的 <code>datapacks</code>，然后进世界执行 <code>/reload</code>。</p></section>
-<details class="sub"><summary>数据包与界面设置</summary>
+<details class="sub"><summary>数据包设置</summary>
 <label class="label" for="packName">数据包名称</label><input id="packName" style="width:100%" maxlength="100">
 <div class="line sub"><label><span class="label">游戏版本</span><select id="version"><option value="26.4">Java 26.4</option><option value="26.3">Java 26.3</option><option value="custom">自定义 / 导入版本</option></select></label><label><span class="label">数据包格式</span><input id="packFormat" style="width:80px" placeholder="129.0"></label></div>
 <label class="muted"><input id="unlock" type="checkbox"> 游戏内自动解锁常规配方（生成进度文件）</label>
@@ -510,6 +676,151 @@ Object.assign(DICT,{
 DICT['配方设置 · 分类、分组']=['Recipe category and group','Categoría y grupo','श्रेणी और समूह','الفئة والمجموعة','Catégorie et groupe','Категория и группа','分類とグループ','분류와 그룹','หมวดหมู่และกลุ่ม'];
 DICT['撤销删除']=['Undo deletion','Deshacer eliminación','हटाना पूर्ववत करें','تراجع عن الحذف','Annuler la suppression','Отменить удаление','削除を取り消す','삭제 취소','เลิกทำการลบ'];
 DICT['仅保留前四个材料，继续吗？']=['Keep only the first four ingredients?','¿Conservar solo los cuatro primeros ingredientes?','केवल पहली चार सामग्रियाँ रखें?','الاحتفاظ بأول أربعة مكونات فقط؟','Garder uniquement les quatre premiers ingrédients ?','Оставить только первые четыре ингредиента?','最初の4個だけ残しますか？','처음 네 재료만 남길까요?','เก็บเฉพาะวัตถุดิบสี่รายการแรกไหม'];
+Object.assign(DICT,{
+ "界面主题": [
+  "Theme",
+  "Tema",
+  "थीम",
+  "السمة",
+  "Thème",
+  "Тема",
+  "テーマ",
+  "테마",
+  "ธีม"
+ ],
+ "原版": [
+  "Vanilla",
+  "Original",
+  "मूल",
+  "الأصلية",
+  "Classique",
+  "Классика",
+  "バニラ",
+  "기본",
+  "ดั้งเดิม"
+ ],
+ "白灰": [
+  "White & grey",
+  "Blanco y gris",
+  "सफेद और धूसर",
+  "أبيض ورمادي",
+  "Blanc et gris",
+  "Светлая",
+  "白とグレー",
+  "화이트 그레이",
+  "ขาวเทา"
+ ],
+ "灰黑": [
+  "Charcoal",
+  "Carbón",
+  "गहरा धूसर",
+  "فحمي",
+  "Anthracite",
+  "Графит",
+  "ダークグレー",
+  "차콜",
+  "เทาดำ"
+ ],
+ "末地": [
+  "The End",
+  "El End",
+  "द एंड",
+  "النهاية",
+  "L’End",
+  "Энд",
+  "ジ・エンド",
+  "엔드",
+  "ดิเอนด์"
+ ],
+ "跟随主题": [
+  "Match theme",
+  "Según el tema",
+  "थीम के अनुसार",
+  "حسب السمة",
+  "Selon le thème",
+  "Как в теме",
+  "テーマに合わせる",
+  "테마에 맞춤",
+  "ตามธีม"
+ ],
+ "黑色": [
+  "Black",
+  "Negro",
+  "काला",
+  "أسود",
+  "Noir",
+  "Чёрный",
+  "黒",
+  "검정",
+  "ดำ"
+ ],
+ "黄色": [
+  "Yellow",
+  "Amarillo",
+  "पीला",
+  "أصفر",
+  "Jaune",
+  "Жёлтый",
+  "黄色",
+  "노랑",
+  "เหลือง"
+ ],
+ "橘色": [
+  "Orange",
+  "Naranja",
+  "नारंगी",
+  "برتقالي",
+  "Orange",
+  "Оранжевый",
+  "オレンジ",
+  "주황",
+  "ส้ม"
+ ],
+ "薄荷绿": [
+  "Mint",
+  "Menta",
+  "पुदीना",
+  "نعناعي",
+  "Menthe",
+  "Мятный",
+  "ミント",
+  "민트",
+  "มิ้นต์"
+ ],
+ "天蓝": [
+  "Sky blue",
+  "Celeste",
+  "आसमानी",
+  "سماوي",
+  "Bleu ciel",
+  "Голубой",
+  "空色",
+  "하늘색",
+  "ฟ้า"
+ ],
+ "淡紫": [
+  "Lilac",
+  "Lila",
+  "हल्का बैंगनी",
+  "بنفسجي فاتح",
+  "Lilas",
+  "Сиреневый",
+  "薄紫",
+  "연보라",
+  "ม่วงอ่อน"
+ ],
+ "数据包设置": [
+  "Data pack settings",
+  "Ajustes del paquete",
+  "डेटा पैक सेटिंग",
+  "إعدادات حزمة البيانات",
+  "Réglages du pack",
+  "Настройки датапака",
+  "データパック設定",
+  "데이터 팩 설정",
+  "การตั้งค่าดาต้าแพ็ก"
+ ]
+});
 const languages=['en','es','hi','ar','fr','ru','ja','ko','th'];
 const languageTags={zh:'zh-Hans',en:'en',es:'es',hi:'hi',ar:'ar',fr:'fr',ru:'ru',ja:'ja',ko:'ko',th:'th'};
 function supportedLocale(){
@@ -543,7 +854,7 @@ function renderStaticLocale(){
  document.documentElement.lang=languageTags[uiLang];
  document.documentElement.dir=uiLang==='ar'?'rtl':'ltr';
  for(const [el,a,source] of staticI18n){if(a)el.setAttribute(a,L(source));else el.nodeValue=L(source);}
- $('locale').value=localeMode;
+ $('locale').value=localeMode;refreshPalette();
 }
 function applyLocale(mode){
  if(mode!=='auto'&&mode!=='zh'&&!languages.includes(mode))return;
@@ -567,7 +878,7 @@ if(atlas){
  const atlasUrl=URL.createObjectURL(new Blob([pixels],{type:'image/png'}));
  document.documentElement.style.setProperty('--atlas','url("'+atlasUrl+'")');
 }
-const settingsDefault={name:'我的自定义合成',version:'26.4',format:'129.0',theme:'white',unlock:true,perPage:96,zoom:56,game:''};
+const settingsDefault={name:'我的自定义合成',version:'26.4',format:'129.0',theme:'auto',unlock:true,perPage:96,zoom:56,game:''};
 const presetFormat={'26.4':'129.0','26.3':'121.0'};
 const isObj=x=>x&&typeof x==='object'&&!Array.isArray(x);
 const own=(obj,key)=>Object.prototype.hasOwnProperty.call(obj,key);
@@ -740,9 +1051,14 @@ function setSize(n){
  draft.size=n;setDirty();renderBoard();renderSelection();
 }
 function keyOf(v){return Array.isArray(v)?(typeof v[0]==='string'?v[0]:null):typeof v==='string'?v:isObj(v)?v.id??v.item??(v.tag&&'#'+v.tag):null}
+// First textured member of each vanilla item tag, resolved from misode/mcmeta 26.4-data.
+// Preview only: recipes and drag payloads always use the original ingredient.
+const tagPreviews={"acacia_logs":"acacia_log","anvil":"anvil","armadillo_food":"spider_eye","arrows":"arrow","axes":"diamond_axe","axolotl_food":"tropical_fish_bucket","bamboo_blocks":"bamboo_block","bars":"iron_bars","beacon_payment_items":"netherite_ingot","beds":"white_bed","bee_food":"dandelion","birch_logs":"birch_log","boats":"oak_boat","book_cloning_target":"writable_book","bookshelf_books":"book","breaks_decorated_pots":"diamond_sword","brewing_potion_inputs":"potion","bundles":"bundle","buttons":"oak_button","camel_food":"cactus","camel_husk_food":"rabbit_foot","candles":"candle","cat_collar_dyes":"white_dye","cat_food":"cod","cauldron_can_remove_dye":"leather_helmet","chains":"iron_chain","cherry_logs":"cherry_log","chest_armor":"leather_chestplate","chest_boats":"oak_chest_boat","chicken_food":"wheat_seeds","clonable_maps":"filled_map","cluster_max_harvestables":"diamond_pickaxe","coal_ores":"coal_ore","coals":"coal","compasses":"compass","completes_find_tree_tutorial":"dark_oak_log","concrete":"white_concrete","concrete_powders":"white_concrete_powder","concrete_slabs":"white_concrete_slab","concrete_stairs":"white_concrete_stairs","copper":"copper_block","copper_chests":"copper_chest","copper_ores":"copper_ore","copper_tool_materials":"copper_ingot","cow_food":"wheat","creeper_drop_music_discs":"music_disc_13","creeper_igniters":"flint_and_steel","crimson_stems":"crimson_stem","cushions":"white_cushion","dampens_vibrations":"white_wool","dark_oak_logs":"dark_oak_log","decorated_pot_ingredients":"brick","decorated_pot_sherds":"angler_pottery_sherd","diamond_ores":"diamond_ore","diamond_tool_materials":"diamond","dirt":"dirt","doors":"oak_door","douses_campfires":"diamond_shovel","drowned_preferred_weapons":"trident","duplicates_allays":"amethyst_shard","dyes":"white_dye","eggs":"egg","emerald_ores":"emerald_ore","enchantable/armor":"leather_boots","enchantable/bow":"bow","enchantable/chest_armor":"leather_chestplate","enchantable/crossbow":"crossbow","enchantable/durability":"leather_boots","enchantable/equippable":"leather_boots","enchantable/fire_aspect":"diamond_sword","enchantable/fishing":"fishing_rod","enchantable/foot_armor":"leather_boots","enchantable/head_armor":"leather_helmet","enchantable/leg_armor":"leather_leggings","enchantable/lunge":"diamond_spear","enchantable/mace":"mace","enchantable/melee_weapon":"diamond_sword","enchantable/mining":"diamond_axe","enchantable/mining_loot":"diamond_axe","enchantable/sharp_weapon":"diamond_sword","enchantable/sweeping":"diamond_sword","enchantable/trident":"trident","enchantable/vanishing":"leather_boots","enchantable/weapon":"diamond_sword","extendable_maps":"filled_map","fence_gates":"acacia_fence_gate","fences":"oak_fence","fishes":"cod","flowers":"dandelion","foot_armor":"leather_boots","fox_food":"sweet_berries","freeze_immune_wearables":"leather_boots","frog_food":"slime_ball","frostbite_preferred_weapons":"ice_ball","furnace_fuel_bottom_takeable":"water_bucket","furnace_minecart_fuel":"coal","gaze_disguise_equipment":"carved_pumpkin","glazed_terracotta":"white_glazed_terracotta","goat_food":"wheat","gold_ores":"gold_ore","gold_tool_materials":"gold_ingot","grass_blocks":"grass_block","hanging_signs":"oak_hanging_sign","happy_ghast_food":"snowball","happy_ghast_tempt_items":"snowball","harnesses":"white_harness","head_armor":"leather_helmet","hoes":"diamond_hoe","hoglin_food":"crimson_fungus","horse_food":"wheat","horse_tempt_items":"golden_carrot","ignored_by_piglin_babies":"leather","iron_ores":"iron_ore","iron_tool_materials":"iron_ingot","jukebox_containers":"chest","jungle_logs":"jungle_log","knocks_back_players_even_with_zero_damage":"snowball","lanterns":"lantern","lapis_ores":"lapis_ore","leaves":"jungle_leaves","lectern_books":"written_book","leg_armor":"leather_leggings","lightning_rods":"lightning_rod","llama_food":"wheat","llama_tempt_items":"hay_block","logs":"dark_oak_log","logs_that_burn":"dark_oak_log","loom_dyes":"white_dye","loom_patterns":"flower_banner_pattern","mangrove_logs":"mangrove_log","map_invisibility_equipment":"carved_pumpkin","meat":"beef","metal_nuggets":"copper_nugget","moss_blocks":"moss_block","mud":"mud","mushrooms":"brown_mushroom","nautilus_bucket_food":"pufferfish_bucket","nautilus_food":"cod","nautilus_taming_items":"pufferfish_bucket","netherite_tool_materials":"netherite_ingot","non_flammable_wood":"warped_stem","noteblock_top_instruments":"dragon_head","oak_logs":"oak_log","ocelot_food":"cod","ores":"copper_ore","pale_oak_logs":"pale_oak_log","panda_eats_from_ground":"bamboo","panda_food":"bamboo","parrot_food":"wheat_seeds","parrot_poisonous_food":"cookie","pickaxes":"diamond_pickaxe","pig_food":"carrot","piglin_food":"porkchop","piglin_loved":"gold_ore","piglin_preferred_weapons":"crossbow","piglin_repellents":"soul_torch","piglin_safe_armor":"golden_helmet","pillager_preferred_weapons":"crossbow","planks":"oak_planks","poplar_logs":"poplar_log","rabbit_food":"carrot","rails":"rail","redstone_ores":"redstone_ore","repairs_chain_armor":"iron_ingot","repairs_copper_armor":"copper_ingot","repairs_diamond_armor":"diamond","repairs_gold_armor":"gold_ingot","repairs_iron_armor":"iron_ingot","repairs_leather_armor":"leather","repairs_netherite_armor":"netherite_ingot","repairs_turtle_helmet":"turtle_scute","repairs_wolf_armor":"armadillo_scute","sand":"sand","saplings":"oak_sapling","shearable_from_copper_golem":"poppy","sheep_food":"wheat","sheep_wool_dyes":"white_dye","shovels":"diamond_shovel","shulker_boxes":"shulker_box","signs":"oak_sign","skeleton_preferred_weapons":"bow","skulls":"dragon_head","slabs":"oak_slab","small_flowers":"dandelion","smelts_to_glass":"sand","sniffer_food":"torchflower_seeds","soul_fire_base_blocks":"soul_sand","spears":"diamond_spear","spruce_logs":"spruce_log","stairs":"oak_stairs","stone_bricks":"stone_bricks","stone_buttons":"stone_button","stone_crafting_materials":"cobblestone","stone_tool_materials":"cobblestone","strider_food":"warped_fungus","strider_tempt_items":"warped_fungus","sulfur_cube_archetype/bouncy":"oak_planks","sulfur_cube_archetype/cold":"blue_ice","sulfur_cube_archetype/explosive":"tnt","sulfur_cube_archetype/fast_flat":"tube_coral_block","sulfur_cube_archetype/fast_sliding":"packed_ice","sulfur_cube_archetype/high_resistance":"soul_sand","sulfur_cube_archetype/hot":"magma_block","sulfur_cube_archetype/light":"white_wool","sulfur_cube_archetype/regular":"white_concrete_powder","sulfur_cube_archetype/slow_bouncy":"amethyst_block","sulfur_cube_archetype/slow_flat":"iron_block","sulfur_cube_archetype/slow_sliding":"brown_mushroom_block","sulfur_cube_archetype/sticky":"honeycomb_block","sulfur_cube_food":"slime_ball","sulfur_cube_swallowable":"oak_planks","swords":"diamond_sword","terracotta":"terracotta","trapdoors":"acacia_trapdoor","trim_materials":"amethyst_shard","trimmable_armor":"leather_boots","turtle_food":"seagrass","villager_picks_up":"wheat_seeds","villager_plantable_seeds":"wheat_seeds","walls":"cobblestone_wall","warped_stems":"warped_stem","wart_blocks":"nether_wart_block","wither_skeleton_disliked_weapons":"bow","wolf_collar_dyes":"white_dye","wolf_food":"beef","wooden_buttons":"oak_button","wooden_doors":"oak_door","wooden_fences":"oak_fence","wooden_pressure_plates":"oak_pressure_plate","wooden_shelves":"acacia_shelf","wooden_slabs":"oak_slab","wooden_stairs":"oak_stairs","wooden_tool_materials":"oak_planks","wooden_trapdoors":"acacia_trapdoor","wool":"white_wool","wool_carpets":"white_carpet","wool_slabs":"white_wool_slab","wool_stairs":"white_wool_stairs","zombie_horse_food":"red_mushroom"};
 function icon(v,n=1){
  const k=keyOf(v);const wrap=document.createDocumentFragment();if(typeof k!=='string'||!k)return wrap;
- const it=catalog.get(k), label=k.startsWith('#')?'#':k.split(':').pop().split('/').pop();
+ const tag=k.startsWith('#'), short=k.slice(11);
+ const sample=tag&&k.startsWith('#minecraft:')&&own(tagPreviews,short)?tagPreviews[short]:null;
+ const it=catalog.get(sample?'minecraft:'+sample:k), label=k.split(':').pop().split('/').pop();
  const fallback=()=>{const span=document.createElement('span');span.className='glyph';span.textContent=label.length>12?label.slice(0,11)+'…':label;return span};
  if(it?.url){
    const im=document.createElement('img');im.className='sprite';im.alt='';im.draggable=false;im.decoding='async';im.loading='lazy';
@@ -753,7 +1069,11 @@ function icon(v,n=1){
    el.style.backgroundSize=(cols*100)+'% '+(rows*100)+'%';
    el.style.backgroundPosition=((it.tex%cols)/(cols-1)*100)+'% '+(Math.floor(it.tex/cols)/(rows-1)*100)+'%';
    wrap.append(el);
- }else wrap.append(fallback());
+ }else if(!tag)wrap.append(fallback());
+ if(tag||Array.isArray(v)&&v.length>1){
+   const mark=document.createElement('span');mark.className=tag?'tagMark':'optionMark';
+   mark.textContent=tag?'#':'+'+(v.length-1);mark.setAttribute('aria-hidden','true');wrap.append(mark);
+ }
  if(n>1){const t=document.createElement('span');t.className='num';t.textContent=n;wrap.append(t)}
  return wrap;
 }
@@ -819,7 +1139,7 @@ function boardRestore(redo){
  note(redo?L('已重做槽位操作。'):L('已撤销槽位操作。'));
 }
 function updateFlow(){
- const hasMat=draft.slots.some(Boolean), hasOut=Boolean(draft.out);
+ const hasMat=fixed[draft.kind]?fixed[draft.kind].every((_,i)=>draft.slots[i]):draft.slots.some(Boolean), hasOut=Boolean(draft.out);
  const which=draft.kind==='raw'||hasMat&&hasOut?'3':hasMat?'2':'1';
  document.querySelectorAll('.flow-part').forEach(e=>{const current=e.dataset.step===which;e.classList.toggle('now',current);if(current)e.setAttribute('aria-current','step');else e.removeAttribute('aria-current')});
  $('undo').disabled=!undoBoard.length;$('redo').disabled=!redoBoard.length;updateReadiness();
@@ -1279,15 +1599,15 @@ function normalizeSettings(from,meta){
  if(typeof from?.name==='string')cfg.name=from.name.slice(0,100);
  else if(typeof p.description==='string')cfg.name=p.description.slice(0,100);
  if(typeof from?.unlock==='boolean')cfg.unlock=from.unlock;
- if(['gray','white'].includes(from?.theme))cfg.theme=from.theme;
+
  const format=typeof from?.format==='string'?from.format:s;
  if(format&&/^\d{1,6}(?:\.\d{1,6})?$/.test(format)&&Number(format.split('.')[0])>=82){cfg.format=format;cfg.version=Object.keys(presetFormat).find(k=>presetFormat[k]===format)||'custom';cfg.game=typeof from?.game==='string'?from.game:'';}
  syncSettings();
 }
 function syncSettings(){
- $('packName').value=cfg.name;$('version').value=cfg.version;$('theme').value=cfg.theme;$('packFormat').value=cfg.format;
+ $('packName').value=cfg.name;$('version').value=cfg.version;$('packFormat').value=cfg.format;
  $('packFormat').disabled=cfg.version!=='custom';$('unlock').checked=cfg.unlock;
- document.body.classList.toggle('gray',cfg.theme==='gray');
+
  $('verBadge').textContent=cfg.version==='custom'?(cfg.game?'JAVA '+cfg.game:'PACK '+cfg.format):'JAVA '+cfg.version;
  $('perPage').value=String(cfg.perPage);$('zoom').value=String(cfg.zoom);applyZoom();
 }
@@ -1607,16 +1927,25 @@ function commitSweep(a){
  focusSlot=[...a.paint].at(-1);armedSlot=null;selected=null;
  setDirty();renderBoard();renderSelection();note(F('已批量填入 {0} 个材料格。',a.paint.size));
 }
-function renderDrop(candidate){
+function insertAfter(row,y){
+ if(!row?.dataset.recipe)return false;
+ const r=row.getBoundingClientRect();
+ return y>=r.top+r.height/2;
+}
+function renderDrop(candidate,after=false){
+ if(candidate?.dataset.recipe)candidate.classList.toggle('insertAfter',after);
  if(hoverDrop===candidate)return;
- if(hoverDrop)hoverDrop.classList.remove('drop-hover');
+ if(hoverDrop)hoverDrop.classList.remove('drop-hover','insertAfter');
  hoverDrop=candidate;
  if(candidate)candidate.classList.add('drop-hover');
 }
-function performDrop(from,dest,copy=false){
+function performDrop(from,dest,copy=false,after=false){
  if(from.type==='recipe'){
    const key=dest.dataset.recipe;
-   if(key&&key!==from.key){const v=recipes.get(from.key);const a=[...recipes].filter(([k])=>k!==from.key);a.splice(a.findIndex(([k])=>k===key),0,[from.key,v]);recipes=new Map(a);persist();renderRows();note(L("已调整配方顺序。"))}
+   if(key&&key!==from.key&&recipes.has(key)&&recipes.has(from.key)){
+     const v=recipes.get(from.key),a=[...recipes].filter(([k])=>k!==from.key);
+     const position=a.findIndex(([k])=>k===key)+(after?1:0);
+     a.splice(position,0,[from.key,v]);recipes=new Map(a);persist();renderRows();note(L("已调整配方顺序。"))}
    else if(dest.id==='bench'&&canLeave())loadDraft(from.key);
    return;
  }
@@ -1692,7 +2021,7 @@ function drawDrag(a){
  }
  a.chip.style.transform='translate3d('+(e.clientX+12)+'px,'+(e.clientY+12)+'px,0)';
  for(const slot of a.preview)if(!slot.classList.contains('sweep-slot'))slot.classList.add('sweep-slot');
- renderDrop(dest);
+ renderDrop(dest,insertAfter(dest,e.clientY));
 }
 window.addEventListener('pointerup',e=>{
  const a=activePointer;if(!a||e.pointerId!==a.id)return;
@@ -1700,15 +2029,69 @@ window.addEventListener('pointerup',e=>{
  if(moved){a.path.push(e);flushPath(a)}
  if(moved){e.preventDefault();if(a.el.hasPointerCapture?.(e.pointerId))a.el.releasePointerCapture(e.pointerId)}
  if(moved)suppressClick={x:e.clientX,y:e.clientY,until:performance.now()+110};
+ const after=dest&&insertAfter(dest,e.clientY);
  disposePointer(moved);
  if(a.paint.size)commitSweep(a);
- else if(dest){performDrop(a.from,dest,e.ctrlKey||e.metaKey);armedSlot=null;renderBoard();renderSelection()}
+ else if(dest){performDrop(a.from,dest,e.ctrlKey||e.metaKey,after);armedSlot=null;renderBoard();renderSelection()}
 });
 for(const k of ['pointercancel','blur'])window.addEventListener(k,()=>disposePointer(false));
 window.addEventListener('click',e=>{if(suppressClick&&performance.now()<suppressClick.until&&Math.hypot(e.clientX-suppressClick.x,e.clientY-suppressClick.y)<6&&e.detail){suppressClick=null;e.preventDefault();e.stopImmediatePropagation()}},true);
 document.addEventListener('dragstart',e=>{if(e.target.closest?.('[data-ui-drag],.sprite'))e.preventDefault()});
 const on=(i,event,handler)=>$(i).addEventListener(event,handler);
 function renderTypeOptions(){$('kind').replaceChildren(...Object.entries(types).map(([v,n])=>new Option(L(n),v)));$('kind').value=draft.kind}
+// Appearance belongs to this browser. Opening a project should not change it.
+const skins={
+ vanilla:['原版','#23352b','#dbd9d0','#397c24'],
+ light:['白灰','#c2cad4','#fafafa','#54667a'],
+ dark:['灰黑','#151618','#404249','#d0d6db'],
+ cs:['CS2','#101929','#364559','#ffb032'],
+ end:['末地','#191126','#4b3c63','#d3afff']
+};
+const surrounds={
+ auto:['跟随主题','linear-gradient(135deg,#eee 50%,#31333a 50%)'],
+ white:['暖白','#f8f7f1'],gray:['石灰','#cbcdd1'],black:['黑色','#0d0e10'],
+ yellow:['黄色','#f9da69'],orange:['橘色','#f4a15b'],mint:['薄荷绿','#badac9'],
+ sky:['天蓝','#b4d5ec'],lilac:['淡紫','#d3c6ec']
+};
+let skin='vanilla',surround=own(surrounds,cfg.theme)?cfg.theme:'auto';
+try{
+ const saved=JSON.parse(localStorage.getItem('mcs-appearance'));
+ if(own(skins,saved?.skin))skin=saved.skin;
+ if(own(surrounds,saved?.surround))surround=saved.surround;
+}catch{}
+function setAppearance(){
+ document.body.dataset.skin=skin;
+ if(surround==='auto')document.body.style.removeProperty('--custom-page');
+ else document.body.style.setProperty('--custom-page',surrounds[surround][1]);
+ $('bgName').textContent=L(surrounds[surround][0]);
+ for(const b of document.querySelectorAll('[data-skin-choice]'))b.setAttribute('aria-pressed',String(b.dataset.skinChoice===skin));
+ for(const b of document.querySelectorAll('[data-bg-choice]'))b.setAttribute('aria-pressed',String(b.dataset.bgChoice===surround));
+}
+function refreshPalette(){
+ for(const [group,choices] of [['skins',skins],['swatches',surrounds]]){
+   const pane=$(group);pane.replaceChildren();
+   for(const [id,[key,top,base,accent]] of Object.entries(choices)){
+     const button=document.createElement('button');
+     button.type='button';button.title=L(key);button.setAttribute('aria-label',L(key));
+     if(base){
+       button.dataset.skinChoice=id;
+       const preview=document.createElement('i');preview.setAttribute('aria-hidden','true');
+       preview.style.cssText='--top:'+top+';--base:'+base+';--sample:'+accent;
+       button.append(preview,L(key));
+     }else{
+       button.dataset.bgChoice=id;button.style.setProperty('--swatch',top);
+     }
+     button.onclick=()=>{
+       if(base)skin=id;else surround=id;
+       setAppearance();
+       try{localStorage.setItem('mcs-appearance',JSON.stringify({skin,surround}))}
+       catch{note(L('浏览器存储空间不足，建议下载工程 JSON。'))}
+     };
+     pane.append(button);
+   }
+ }
+ setAppearance();
+}
 const prefs={flow:true,hints:true,animate:true,history:false,wipe:false,remove:true,replace:true,leave:false};
 try{
  const stored=JSON.parse(localStorage.getItem('mcs-prefs-v1'));
@@ -1863,7 +2246,7 @@ for(const elem of [$('drop'),document.body]){
  elem.addEventListener('drop',e=>{if(e.dataTransfer.files.length){e.preventDefault();e.stopPropagation();$('drop').classList.remove('hot');importFiles([...e.dataTransfer.files]).catch(notifyError)}});
 }
 document.addEventListener('keydown',e=>{
- if($('preferences').open)return;
+ if($('preferences').open||e.isComposing)return;
  if(e.key==='Escape'&&activePointer){e.preventDefault();disposePointer(false);return}
  if(e.key==='Escape'&&(selected||armedSlot!==null)){selected=null;armedSlot=null;renderBoard();renderSelection()}
  const typing=e.target?.matches?.('input,textarea,select,[contenteditable]');
@@ -1871,7 +2254,7 @@ document.addEventListener('keydown',e=>{
  if(!typing&&k==='/'&&!e.ctrlKey&&!e.altKey&&!e.metaKey&&!e.isComposing){
    e.preventDefault();$('search').focus();$('search').select();return;
  }
- if(!typing&&(e.ctrlKey||e.metaKey)&&['z','y'].includes(k)){e.preventDefault();boardRestore(k==='y'||e.shiftKey)}
+ if((!typing||e.target?.matches('select'))&&(e.ctrlKey||e.metaKey)&&['z','y'].includes(k)){e.preventDefault();boardRestore(k==='y'||e.shiftKey)}
  if(!typing&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&/^[1-9]$/.test(k)){
    const b=$('invgrid').querySelectorAll('[data-item]')[Number(k)-1];if(b){e.preventDefault();b.click()}
  }
@@ -1882,7 +2265,7 @@ on('exportJson','click',()=>{
 });
 on('exportProject','click',()=>{
  try{if(busy||!tLoaded)fail(L('本机文件还在加载，请稍等再导出。'));const rs=gather();if(!rs.size)fail(L("请先制作或导入一个配方。"));
-  const data={kind:'minecraft-recipe-studio',version:1,settings:cfg,metadata,recipes:[...rs].map(([id,v])=>({id,...v})),extraFiles:[...passthrough].map(([k,b])=>[k,b64(b)])};
+  const data={kind:'minecraft-recipe-studio',version:1,settings:{...cfg,theme:undefined},metadata,recipes:[...rs].map(([id,v])=>({id,...v})),extraFiles:[...passthrough].map(([k,b])=>[k,b64(b)])};
   download(strJSON(data),fileName(cfg.name)+'.studio.json');note(L("已导出 ")+rs.size+L(" 条配方的可编辑工程。"));
  }catch(e){notifyError(e)}
 });
@@ -1892,7 +2275,7 @@ on('exportPack','click',()=>{
 on('packName','change',()=>{cfg.name=$('packName').value.trim()||L(settingsDefault.name);syncSettings();persist()});
 on('version','change',()=>{cfg.version=$('version').value;if(presetFormat[cfg.version])cfg.format=presetFormat[cfg.version];cfg.game='';syncSettings();persist()});
 on('packFormat','change',()=>{try{const s=$('packFormat').value.trim();formatPair(s);cfg.format=s;syncSettings();persist()}catch(e){notifyError(e)}});
-on('theme','change',()=>{cfg.theme=$('theme').value;syncSettings();persist()});
+
 on('unlock','change',()=>{cfg.unlock=$('unlock').checked;persist()});
 on('randomRecipe','click',rollRecipe);
 on('randomRecipe','animationend',()=>$('randomRecipe').classList.remove('rolling'));
@@ -1901,6 +2284,11 @@ on('example','click',()=>{
  const r={type:'minecraft:crafting_shaped',pattern:['AA','AA'],key:{A:'#minecraft:planks'},result:{id:'minecraft:crafting_table',count:2}};
  draft=fromRaw(nextId('studio:extra_crafting_tables'),r,2);dirty=true;rawDirty=false;focusSlot=0;armedSlot=null;selected=null;resetBoardHistory();renderAll();storeWorkbench();note(L("示例：四块任意木板合成两个工作台。可继续编辑或保存。"));
 });
+for(const [selector,item] of [['section.card .bar h2','crafting_table'],['aside.card .bar h2','book'],['.inv strong','chest'],['.aside-group h3','hopper'],['.aside-group:last-of-type h3','bundle']]){
+ const label=document.querySelector(selector);
+ const badge=document.createElement('span');badge.className='headingIcon';badge.setAttribute('aria-hidden','true');
+ badge.append(icon('minecraft:'+item));label.prepend(badge);
+}
 for(const r of recipes.values())collectIDs(r.recipe);
 syncSettings();renderAll();
  if(rawDirty&&recovered){$('preview').value=restoredRaw;$('rawPanel').open=true;updateReadiness();}
