@@ -361,6 +361,18 @@ footer{margin-top:18px;padding:12px 14px;background:var(--panel);border:1px soli
  #creativeFilterWrap select{flex:1 0 60%;min-width:0}
  #creativeFilterWrap #modTag{flex-basis:100%}
 }
+#bulkBar:not([hidden]){display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:var(--soft);padding:8px;margin-top:8px}
+#bulkBar label{display:flex;align-items:center;gap:6px;cursor:pointer}
+#pickAll{width:18px;height:18px;margin:0}
+#pickCount{direction:ltr;white-space:nowrap}
+#deletePicked{margin-inline-start:auto;background:#a32e25;color:white;border-color:#74251f;box-shadow:inset 0 -3px #641b18}
+#deletePicked:enabled:hover{background:#be3d33}
+#bulkMode[aria-pressed=true]{background:var(--primary);color:var(--on);box-shadow:none}
+.row[role=checkbox]{user-select:none}
+.row[aria-checked=true]{background:var(--soft);border-color:var(--focus);box-shadow:inset 3px 0 var(--primary)}
+.pickMark{width:20px;height:20px;display:grid;place-items:center;border:1px solid var(--keyLine);background:var(--field)}
+.row[aria-checked=true] .pickMark{background:var(--primary);color:var(--on)}
+.row[aria-checked=true] .pickMark::before{content:'✓';font:700 16px system-ui}
 </style>
 </head>
 <body><header class="mast"><div class="shell"><div class="brand"><svg viewBox="0 0 32 34" class="cube" aria-hidden="true" shape-rendering="crispEdges">
@@ -371,7 +383,7 @@ footer{margin-top:18px;padding:12px 14px;background:var(--panel);border:1px soli
 <path fill="#70ae3d" d="M2 9l14 7v5l-4-2v3l-4-2v-4l-3-1v2l-3-2z"/><path fill="#427532" d="M16 16l14-7v6l-4 2v-2l-4 2v4l-3 2v-3l-3 1z"/>
 <path fill="#9cd858" d="M16 2 30 9l-14 7L2 9z"/><path fill="#6ab442" d="M6 9l4-2 4 2-4 2zm10-3 4-2 4 2-4 2zm-2 7 6-3 4 2-6 3z"/>
 </svg>
-<div><div class="caption">MINECRAFT JAVA · DATA PACKS</div><h1>合成数据包 Studio</h1></div></div><div class="line game-links"><span class="badge" id="verBadge">JAVA 26.4</span><a href="https://github.com/QianLieXian/minecraft-recipe-studio" target="_blank" rel="noopener">GitHub 源码</a><strong>v1.8.0</strong><label class="locale-label" for="locale">界面语言</label><select id="locale" aria-label="界面语言"><option value="auto">🌐 Auto</option><option value="zh">简体中文</option><option value="en">English</option><option value="es">Español</option><option value="hi">हिन्दी</option><option value="ar">العربية</option><option value="fr">Français</option><option value="ru">Русский</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="th">ไทย</option></select></div><button id="openPrefs" aria-label="设置" aria-haspopup="dialog"><svg width="17" height="17" aria-hidden="true" viewBox="0 0 16 16"><path fill="currentColor" fill-rule="evenodd" d="M6 0h4v2h2V1h2v2h1v2h-1v1h2v4h-2v2h1v2h-3v-1h-2v3H6v-3H4v1H1v-2h1v-2H0V6h2V4H1V2h3v1h2zM6 5v1H5v4h1v1h4v-1h1V6h-1V5z"/></svg><span>设置</span></button></div></header>
+<div><div class="caption">MINECRAFT JAVA · DATA PACKS</div><h1>合成数据包 Studio</h1></div></div><div class="line game-links"><span class="badge" id="verBadge">JAVA 26.4</span><a href="https://github.com/QianLieXian/minecraft-recipe-studio" target="_blank" rel="noopener">GitHub 源码</a><strong>v1.9.0</strong><label class="locale-label" for="locale">界面语言</label><select id="locale" aria-label="界面语言"><option value="auto">🌐 Auto</option><option value="zh">简体中文</option><option value="en">English</option><option value="es">Español</option><option value="hi">हिन्दी</option><option value="ar">العربية</option><option value="fr">Français</option><option value="ru">Русский</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="th">ไทย</option></select></div><button id="openPrefs" aria-label="设置" aria-haspopup="dialog"><svg width="17" height="17" aria-hidden="true" viewBox="0 0 16 16"><path fill="currentColor" fill-rule="evenodd" d="M6 0h4v2h2V1h2v2h1v2h-1v1h2v4h-2v2h1v2h-3v-1h-2v3H6v-3H4v1H1v-2h1v-2H0V6h2V4H1V2h3v1h2zM6 5v1H5v4h1v1h4v-1h1V6h-1V5z"/></svg><span>设置</span></button></div></header>
 <dialog id="preferences" aria-labelledby="settingsTitle">
  <div class="prefHead"><h2 id="settingsTitle">设置</h2><button id="closePrefs" aria-label="关闭">×</button></div>
  <div class="prefNav"><button data-section="displayPrefs" aria-pressed="true">显示</button><button data-section="safetyPrefs" aria-pressed="false">操作确认</button><button data-section="helpPrefs" aria-pressed="false">使用说明</button></div>
@@ -430,10 +442,13 @@ footer{margin-top:18px;padding:12px 14px;background:var(--panel);border:1px soli
 <div id="feedback" role="status" class="feedback"></div>
 </div></section>
 <aside class="card" aria-label="配方管理">
-<div class="bar"><h2>定制配方 <span class="muted" id="total">0</span></h2><button id="newRecipe">＋ 新配方</button></div>
+<div class="bar"><h2>定制配方 <span class="muted" id="total">0</span></h2><div class="line"><button id="bulkMode" aria-controls="bulkBar" aria-pressed="false">批量删除</button><button id="newRecipe">＋ 新配方</button></div></div>
 <div class="body">
 <div class="line"><button class="green grow" id="save">保存当前配方</button><button id="example" title="载入一个可以修改的工作台示例">看示例</button></div>
-<p class="work-status" id="workStatus" role="status"></p><label class="sr" for="savedSearch">搜索已保存配方</label><input id="savedSearch" type="search" placeholder="按配方 ID、产出或类型搜索" autocomplete="off" style="width:100%;margin-top:8px"><div id="restoreStrip" role="status" hidden><bdi id="removedKey"></bdi><button id="restoreRecipe">撤销删除</button></div><div class="rows" id="rows" aria-label="已保存的配方"></div><button id="moreRecipes" hidden>显示更多配方</button><div id="saveTarget" class="drop">把产出拖到这里，保存当前配方</div>
+<p class="work-status" id="workStatus" role="status"></p><label class="sr" for="savedSearch">搜索已保存配方</label><input id="savedSearch" type="search" placeholder="按配方 ID、产出或类型搜索" autocomplete="off" style="width:100%;margin-top:8px"><div id="bulkBar" hidden>
+<label><input type="checkbox" id="pickAll"><span id="pickLabel"></span></label>
+<output id="pickCount"></output><button id="deletePicked" disabled>删除所选</button>
+</div><div id="restoreStrip" role="status" hidden><bdi id="removedKey"></bdi><button id="restoreRecipe">撤销删除</button></div><div class="rows" id="rows" aria-label="已保存的配方"></div><button id="moreRecipes" hidden>显示更多配方</button><div id="saveTarget" class="drop">把产出拖到这里，保存当前配方</div>
 <section class="aside-group"><h3>从文件导入</h3><div class="line"><button id="openJson">导入配方 / 数据包</button><button id="openJar">导入游戏 / 模组 JAR</button><button id="openDir">选择数据包文件夹</button><input id="folder" class="sr" type="file" webkitdirectory multiple tabindex="-1"><input id="load" class="sr" type="file" accept=".json,.zip,.jar" multiple tabindex="-1"><input id="assets" class="sr" type="file" accept=".jar,.zip,.json" multiple tabindex="-1"></div>
 <p class="muted slim" id="sidebarStatus" role="status"></p><div class="drop" id="drop">拖入游戏 / 模组 JAR、数据包 ZIP 或 JSON<br>可一次拖多个文件，只在本机读取</div><details class="importfiles" id="sourceDetails"><summary>导入记录与版本 <span id="sourceCount">0</span></summary><ul id="assetSources" class="source-list"></ul><pre id="sourceReport" class="muted" style="white-space:pre-wrap"></pre></details></section>
 <section class="aside-group"><h3>下载与安装</h3><div class="line"><button id="exportPack" class="green grow">下载数据包 ZIP</button><button id="exportJson">单条 JSON</button><button id="exportProject">工程备份</button><button id="checkPack">检查配方</button></div><pre hidden id="packReport" class="pack-report" aria-live="polite"></pre>
@@ -834,6 +849,15 @@ Object.assign(DICT,{
  '全部分组':['All groups','Todos los grupos','सभी समूह','كل المجموعات','Tous les groupes','Все группы','すべての分類','모든 그룹','ทุกกลุ่ม'],
  '全部物品':['All items','Todos los objetos','सभी वस्तुएँ','كل العناصر','Tous les objets','Все предметы','すべてのアイテム','모든 아이템','ไอเทมทั้งหมด'],
  '按物品标签筛选':['Filter by item tag','Filtrar por etiqueta','टैग से छाँटें','تصفية حسب الوسم','Filtrer par tag','Фильтр по тегу','タグで絞り込む','태그로 필터링','กรองตามแท็ก']
+});
+Object.assign(DICT,{
+ '批量删除':['Bulk delete','Borrado múltiple','एक साथ हटाएँ','حذف متعدد','Suppression groupée','Массовое удаление','一括削除','일괄 삭제','ลบหลายรายการ'],
+ '取消':['Cancel','Cancelar','रद्द करें','إلغاء','Annuler','Отмена','キャンセル','취소','ยกเลิก'],
+ '全选':['Select all','Seleccionar todo','सभी चुनें','تحديد الكل','Tout sélectionner','Выбрать всё','すべて選択','전체 선택','เลือกทั้งหมด'],
+ '全选搜索结果':['Select all results','Seleccionar resultados','सभी परिणाम चुनें','تحديد كل النتائج','Tous les résultats','Все результаты','検索結果をすべて選択','검색 결과 전체 선택','เลือกทุกผลลัพธ์'],
+ '删除所选':['Delete selected','Eliminar selección','चयन हटाएँ','حذف المحدد','Supprimer la sélection','Удалить выбранное','選択項目を削除','선택 삭제','ลบที่เลือก'],
+ '确认删除选中的 {0} 条配方？':['Delete {0} selected recipes?','¿Eliminar {0} recetas seleccionadas?','चुनी हुई {0} रेसिपी हटाएँ?','حذف {0} وصفات محددة؟','Supprimer les {0} recettes sélectionnées ?','Удалить выбранные рецепты ({0})?','選択した {0} 件のレシピを削除しますか？','선택한 조합법 {0}개를 삭제할까요?','ลบ {0} สูตรที่เลือกไหม'],
+ '已删除 {0} 条配方':['Deleted {0} recipes','{0} recetas eliminadas','{0} रेसिपी हटाईं','تم حذف {0} وصفات','{0} recettes supprimées','Удалено рецептов: {0}','{0} 件削除しました','조합법 {0}개 삭제됨','ลบแล้ว {0} สูตร']
 });
 const languages=['en','es','hi','ar','fr','ru','ja','ko','th'];
 const languageTags={zh:'zh-Hans',en:'en',es:'es',hi:'hi',ar:'ar',fr:'fr',ru:'ru',ja:'ja',ko:'ko',th:'th'};
@@ -1512,37 +1536,100 @@ function updateReadiness(){
  if(!err&&active&&draft.id!==active)state.textContent=L('保存将新增配方，原配方保持不变。');
 }
 // Keep the most recent deletion in this tab only. Restoring must never replace a newer recipe.
-let removedRecipe=null;
+
 function clearEditor(){
  const {kind,size}=draft;
  active=null;draft=empty(nextId());draft.kind=kind;draft.size=size;
  dirty=false;rawDirty=false;focusSlot=0;armedSlot=selected=null;
  resetBoardHistory();invalidatePackReport();renderAll();storeWorkbench();note('');
 }
-function deleteRecipe(key){
- if(!recipes.has(key)||prefs.remove&&!confirm(L('删除 ')+key+'?'))return;
- removedRecipe={key,entry:recipes.get(key),position:[...recipes.keys()].indexOf(key)};
- recipes.delete(key);persist();invalidatePackReport();
- if(active===key){
+let bulkMode=false,bulkAnchor=null,removedBatch=[];
+const picked=new Set(),matches=new Set();
+function resetSelection(){
+ picked.clear();bulkAnchor=null;
+}
+function syncBulk(){
+ $('bulkMode').disabled=!recipes.size;
+ $('bulkMode').setAttribute('aria-pressed',String(bulkMode));
+ $('bulkMode').textContent=L(bulkMode?'取消':'批量删除');
+ $('bulkBar').hidden=!bulkMode;
+ if(!bulkMode)return;
+ const all=$('pickAll');
+ all.disabled=!matches.size;
+ all.checked=!!matches.size&&picked.size===matches.size;
+ all.indeterminate=!!picked.size&&!all.checked;
+ $('pickLabel').textContent=L($('savedSearch').value.trim()?'全选搜索结果':'全选');
+ $('pickCount').textContent=picked.size+' / '+matches.size;
+ $('deletePicked').disabled=!picked.size;
+ for(const row of $('rows').children){
+   if(row.dataset.recipe)row.setAttribute('aria-checked',String(picked.has(row.dataset.recipe)));
+ }
+}
+function toggleBulk(){
+ bulkMode=!bulkMode;resetSelection();renderRows();
+}
+$('bulkMode').onclick=toggleBulk;
+$('pickAll').onchange=e=>{
+ resetSelection();
+ if(e.target.checked)for(const key of matches)picked.add(key);
+ syncBulk();
+};
+function togglePick(key,range){
+ const select=!picked.has(key);
+ const mark=k=>select?picked.add(k):picked.delete(k);
+ if(range&&matches.has(bulkAnchor)){
+   const keys=[...matches],a=keys.indexOf(bulkAnchor),b=keys.indexOf(key);
+   for(let i=Math.min(a,b);i<=Math.max(a,b);i++)mark(keys[i]);
+ }else mark(key);
+ bulkAnchor=key;syncBulk();
+}
+$('deletePicked').onclick=()=>deleteRecipes(picked);
+function deleteRecipes(keys){
+ const removed=[];
+ let position=0;
+ for(const [key,entry] of recipes){
+   if(keys.has(key))removed.push({key,entry,position});
+   position++;
+ }
+ if(!removed.length)return;
+ const prompt=removed.length===1?L('删除 ')+removed[0].key+'?':F('确认删除选中的 {0} 条配方？',removed.length);
+ if(prefs.remove&&!confirm(prompt))return;
+ const deletingActive=keys.has(active);
+ removedBatch=removed;
+ for(const {key} of removed)recipes.delete(key);
+ bulkMode=false;resetSelection();persist();invalidatePackReport();
+ if(deletingActive){
    if(!dirty&&!rawDirty){clearEditor();return}
    active=null;storeWorkbench();
  }
  renderRows();updateReadiness();
 }
 $('restoreRecipe').onclick=()=>{
- if(!removedRecipe)return;
- const {key,entry,position}=removedRecipe;
- if(recipes.has(key))return;
- const rows=[...recipes];rows.splice(position,0,[key,entry]);recipes=new Map(rows);
- removedRecipe=null;$('savedSearch').value='';
- if(active===null&&draft.id===key&&!dirty&&!rawDirty){draft.id=nextId();$('rid').value=draft.id}
+ // Merge in one pass. If an ID has been reused, keep the newer entry.
+ const restore=removedBatch.filter(r=>!recipes.has(r.key));
+ if(!restore.length)return;
+ const merged=new Map();
+ let i=0;
+ function insert(){
+   const {key,entry}=restore[i++];
+   merged.set(key,entry);
+ }
+ for(const [key,entry] of recipes){
+   while(i<restore.length&&restore[i].position<=merged.size)insert();
+   merged.set(key,entry);
+ }
+ while(i<restore.length)insert();
+ recipes=merged;
+ removedBatch=[];bulkMode=false;resetSelection();$('savedSearch').value='';
+ if(active===null&&recipes.has(draft.id)&&!dirty&&!rawDirty){draft.id=nextId();$('rid').value=draft.id}
  persist();invalidatePackReport();renderRows();updateReadiness();
 };
 const recipeThumbs=new WeakMap();let recipeWindow=80;
 function renderRows(){
- if(removedRecipe&&recipes.has(removedRecipe.key))removedRecipe=null;
- $('restoreStrip').hidden=!removedRecipe;
- if(removedRecipe)$('removedKey').title=$('removedKey').textContent=removedRecipe.key;
+ removedBatch=removedBatch.filter(r=>!recipes.has(r.key));
+ $('restoreStrip').hidden=!removedBatch.length;
+ if(removedBatch.length)$('removedKey').title=$('removedKey').textContent=removedBatch.length===1?removedBatch[0].key:F('已删除 {0} 条配方',removedBatch.length);
+ matches.clear();
  $('total').textContent='· '+recipes.size;
  const filter=$('savedSearch')?.value.trim().toLowerCase()||'';
  const boxes=[];let seen=0;
@@ -1552,6 +1639,7 @@ function renderRows(){
     const type=String(r.recipe.type||'').replace(/^minecraft:/,'');
     if(![k,outputID,human(outputID),L(types[type]||types.raw)].some(v=>String(v||'').toLowerCase().includes(filter)))continue;
    }
+   if(bulkMode)matches.add(k);
    seen++;if(seen>recipeWindow&&k!==active)continue;
    const memo=recipeThumbs.get(r);if(!memo)recipeThumbs.set(r,fromRaw(k,r.recipe,r.size));const d=memo||recipeThumbs.get(r), item=d.out||r.recipe.result;
    const row=document.createElement('div');row.className='row'+(active===k?' on':'');row.tabIndex=0;row.setAttribute('role','button');row.setAttribute('aria-label',L("打开 ")+k);row.dataset.uiDrag='recipe';row.dataset.recipe=k;
@@ -1560,14 +1648,24 @@ function renderRows(){
    const result=document.createElement('div');result.className='miniout';result.append(icon(typeof item==='string'?item:item?.id||item?.item,item?.count||1));
    const lab=document.createElement('div');lab.style.minWidth='0';const title=document.createElement('strong'), sub=document.createElement('small');
    title.textContent=human(typeof item==='string'?item:item?.id||item?.item)||k;title.title=k;sub.textContent=k+' · '+L(types[d.kind]);lab.append(title,sub);
-   const del=document.createElement('button');del.textContent='×';del.setAttribute('aria-label',L("删除 ")+k);
-   del.onclick=e=>{e.stopPropagation();deleteRecipe(k)};
-   row.append(mini,result,lab,del);
-   row.onclick=()=>{if(active!==k&&canLeave())loadDraft(k)};
+   row.append(mini,result,lab);
+   if(bulkMode){
+     delete row.dataset.uiDrag;
+     row.setAttribute('role','checkbox');row.setAttribute('aria-label',k);
+     const mark=document.createElement('span');mark.className='pickMark';mark.setAttribute('aria-hidden','true');row.append(mark);
+     row.onclick=e=>togglePick(k,e.shiftKey);
+   }else{
+     const del=document.createElement('button');del.textContent='×';del.setAttribute('aria-label',L("删除 ")+k);
+     del.onclick=e=>{e.stopPropagation();deleteRecipes(new Set([k]))};
+     row.append(del);
+     row.onclick=()=>{if(active!==k&&canLeave())loadDraft(k)};
+   }
    row.onkeydown=e=>{if(e.target===row&&(e.key==='Enter'||e.key===' ')){e.preventDefault();row.click()}};
    boxes.push(row);
  }
  const scroll=$('rows').scrollTop;$('rows').replaceChildren(...boxes);$('rows').scrollTop=scroll;
+ for(const k of picked)if(!matches.has(k))picked.delete(k);
+ syncBulk();
  $('moreRecipes').hidden=seen<=boxes.length;$('moreRecipes').textContent=F('显示更多配方（{0}/{1}）',boxes.length,seen);
  if(!boxes.length){const e=document.createElement('div');e.className='blank';e.textContent=filter?L('没有匹配的配方。'):L('还没有配方。保存工作台，或拖入已有文件。');$('rows').append(e)}
 }
@@ -2412,7 +2510,7 @@ on('newRecipe','click',()=>{
  clearEditor();$('rid').focus();$('rid').select();
 });
 on('save','click',saveRecipe);on('invgrid','click',inventoryClick);
-on('savedSearch','input',()=>{recipeWindow=80;renderRows()});on('moreRecipes','click',()=>{recipeWindow+=80;renderRows()});on('checkPack','click',packCheck);
+on('savedSearch','input',()=>{resetSelection();recipeWindow=80;renderRows()});on('moreRecipes','click',()=>{recipeWindow+=80;renderRows()});on('checkPack','click',packCheck);
 window.addEventListener('pagehide',storeWorkbench);
 let searchLater;on('search','input',()=>{page=0;clearTimeout(searchLater);searchLater=setTimeout(renderInventory,65)});on('source','change',()=>{$('creativeFilter').value='';$('modTag').value='';page=0;renderInventory()});
 on('creativeFilter','change',()=>{$('modTag').value='';page=0;renderInventory()});
@@ -2434,6 +2532,7 @@ for(const elem of [$('drop'),document.body]){
 }
 document.addEventListener('keydown',e=>{
  if($('preferences').open||e.isComposing)return;
+ if(e.key==='Escape'&&bulkMode&&!activePointer&&!e.target?.matches('input,textarea,select')){e.preventDefault();toggleBulk();$('bulkMode').focus();return}
  if(e.key==='Escape'&&activePointer){e.preventDefault();disposePointer(false);return}
  if(e.key==='Escape'&&(selected||armedSlot!==null)){selected=null;armedSlot=null;renderBoard();renderSelection()}
  const typing=e.target?.matches?.('input,textarea,select,[contenteditable]');
